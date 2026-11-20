@@ -44424,7 +44424,18 @@
       "effect" : null,
       "occupants" : [ ]
     } ] ],
-    "layers" : [ ],
+    "layers" : [ {
+      "id" : "layer_1795199727580",
+      "label" : "world map",
+      "imagePath" : "images/maps/world-map/layer_1795199727580.png",
+      "fillColor" : null,
+      "x" : 0.0,
+      "y" : 0.0,
+      "width" : 40.0,
+      "height" : 30.0,
+      "opacity" : 1.0,
+      "zorder" : 0
+    } ],
     "drawings" : [ ],
     "groups" : [ ],
     "mapLinks" : [ ],
