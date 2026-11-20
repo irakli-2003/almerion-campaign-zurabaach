@@ -2351,7 +2351,7 @@
       "occupants" : [ ]
     }, {
       "passable" : true,
-      "terrain" : "DIFFICULT",
+      "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ {
         "kind" : "player",
@@ -3528,7 +3528,7 @@
       } ]
     }, {
       "passable" : true,
-      "terrain" : "CLIMB",
+      "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ {
         "kind" : "monster",
@@ -3609,9 +3609,97 @@
       "occupants" : [ ]
     }, {
       "passable" : true,
-      "terrain" : "CLIMB",
+      "terrain" : "NORMAL",
       "effect" : null,
-      "occupants" : [ ]
+      "occupants" : [ {
+        "kind" : "monster",
+        "monster" : {
+          "id" : "bandit",
+          "name" : "Bandit",
+          "description" : "A desperate or greedy roadside robber with a crossbow and bad intentions.",
+          "type" : "humanoid",
+          "challengeRating" : "1/8",
+          "stats" : {
+            "custom" : { },
+            "strength" : 11,
+            "dexterity" : 12,
+            "constitution" : 12,
+            "intelligence" : 10,
+            "wisdom" : 10,
+            "charisma" : 10
+          },
+          "abilities" : [ {
+            "checks" : {
+              "attackRoll" : false,
+              "savingThrow" : "none",
+              "successfulSaveDamage" : "HALF",
+              "attackBonus" : null,
+              "saveDc" : null
+            },
+            "id" : "scimitar_slash",
+            "name" : "Scimitar Slash",
+            "description" : "A quick curved-blade cut.",
+            "effects" : [ ],
+            "range" : 5.0,
+            "recharge" : 0,
+            "radius" : 0.0,
+            "hpCost" : 0,
+            "manaCost" : 0,
+            "damage" : {
+              "dice" : [ ],
+              "typeId" : null,
+              "constant" : 0
+            }
+          } ],
+          "languages" : [ "common" ],
+          "maxHitPoints" : 0,
+          "armorClass" : 0,
+          "maxMana" : 0,
+          "spellSlots" : [ ],
+          "imagePath" : "images/monsters/bandit.png"
+        },
+        "position" : {
+          "x" : 9,
+          "y" : 7
+        },
+        "inventory" : [ ],
+        "combat" : {
+          "maxHitPoints" : 7,
+          "currentHitPoints" : 7,
+          "maxMana" : 2,
+          "currentMana" : 2,
+          "gold" : 0,
+          "initiative" : 11,
+          "deathSaveFailures" : 0,
+          "downed" : false,
+          "dead" : false,
+          "xpRewardId" : null,
+          "killXp" : 0,
+          "sharedXp" : 0,
+          "downedByPlayerId" : null,
+          "xpRewardResolved" : false,
+          "conditions" : [ ],
+          "notes" : null,
+          "inInitiative" : true,
+          "walkSpeed" : 30,
+          "climbSpeed" : 0,
+          "swimSpeed" : 0,
+          "speedSeeded" : true,
+          "movementUsed" : 0,
+          "deathSaveSuccesses" : 0,
+          "activeEffects" : [ ],
+          "cooldowns" : { },
+          "featureUses" : { },
+          "resistances" : [ ],
+          "enduranceFeature" : null,
+          "featureSpeedBonus" : 0,
+          "castingResource" : null,
+          "spellSlots" : [ ],
+          "actingThisRound" : true
+        },
+        "instanceId" : "e0a393b4-f01f-443b-a529-63335bccd6db",
+        "symbol" : "M"
+      } ]
     }, {
       "passable" : true,
       "terrain" : "CLIMB",
@@ -3629,7 +3717,7 @@
       "occupants" : [ ]
     }, {
       "passable" : true,
-      "terrain" : "CLIMB",
+      "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ {
         "kind" : "player",
@@ -4093,7 +4181,7 @@
       "occupants" : [ ]
     }, {
       "passable" : true,
-      "terrain" : "DIFFICULT",
+      "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ {
         "kind" : "player",
