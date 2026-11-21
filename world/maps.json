@@ -13137,9 +13137,144 @@
           "name" : "Tasha",
           "classId" : "cleric",
           "raceId" : "tiefling",
-          "level" : 5,
-          "xp" : 65,
-          "upgrades" : null,
+          "level" : 6,
+          "xp" : 90,
+          "upgrades" : {
+            "earned" : 5,
+            "unlocks" : [ {
+              "classId" : "cleric",
+              "sourceRequestId" : null,
+              "nodeId" : "potency-1",
+              "branchName" : "Sacred Flame",
+              "name" : "Channel Divinity (1/rest)",
+              "description" : "Channel divine energy once per short or long rest to fuel special effects.\nClass training. If already known, this feat is not granted a second time.",
+              "imagePath" : null,
+              "level" : 5,
+              "historical" : true,
+              "exclusiveWith" : [ ],
+              "reward" : {
+                "hitPoints" : 0,
+                "mana" : 0,
+                "abilityId" : null,
+                "abilityIncrease" : 0,
+                "armorClass" : 0,
+                "attackBonus" : 0,
+                "basicAttackDamage" : 0,
+                "rageDamage" : 0,
+                "speed" : 0,
+                "spellIds" : [ ],
+                "spellAlternatives" : [ ],
+                "features" : [ ]
+              }
+            }, {
+              "classId" : "cleric",
+              "sourceRequestId" : null,
+              "nodeId" : "potency-2",
+              "branchName" : "Sacred Flame",
+              "name" : "Destroy Undead (CR 1/2)",
+              "description" : "Undead of challenge rating 1/2 or lower that fail against your Turn Undead are destroyed outright.\nClass training. If already known, this feat is not granted a second time.",
+              "imagePath" : null,
+              "level" : 5,
+              "historical" : true,
+              "exclusiveWith" : [ ],
+              "reward" : {
+                "hitPoints" : 0,
+                "mana" : 0,
+                "abilityId" : null,
+                "abilityIncrease" : 0,
+                "armorClass" : 0,
+                "attackBonus" : 0,
+                "basicAttackDamage" : 0,
+                "rageDamage" : 0,
+                "speed" : 0,
+                "spellIds" : [ ],
+                "spellAlternatives" : [ ],
+                "features" : [ ]
+              }
+            }, {
+              "classId" : "cleric",
+              "sourceRequestId" : null,
+              "nodeId" : "potency-3",
+              "branchName" : "Sacred Flame",
+              "name" : "Sacred Flame: Momentum",
+              "description" : "Once per short rest, after helping an ally succeed on a check, let that ally move 5 ft to clear supported ground without provoking from the creature you distracted. Uses your reaction. The GM resolves this feat; the app tracks its rest use.",
+              "imagePath" : null,
+              "level" : 5,
+              "historical" : true,
+              "exclusiveWith" : [ ],
+              "reward" : {
+                "hitPoints" : 0,
+                "mana" : 0,
+                "abilityId" : null,
+                "abilityIncrease" : 0,
+                "armorClass" : 0,
+                "attackBonus" : 0,
+                "basicAttackDamage" : 0,
+                "rageDamage" : 0,
+                "speed" : 0,
+                "spellIds" : [ ],
+                "spellAlternatives" : [ ],
+                "features" : [ ]
+              }
+            }, {
+              "classId" : "cleric",
+              "sourceRequestId" : null,
+              "nodeId" : "potency-5",
+              "branchName" : "Sacred Flame",
+              "name" : "Sacred Flame: Breakthrough",
+              "description" : "Once per short rest, replace one attack with a contested Athletics check against a creature within reach, at most one size larger. On success push it 5 ft to clear supported ground, never off a ledge. No damage. The GM resolves this feat; the app tracks its rest use.",
+              "imagePath" : null,
+              "level" : 5,
+              "historical" : true,
+              "exclusiveWith" : [ ],
+              "reward" : {
+                "hitPoints" : 0,
+                "mana" : 0,
+                "abilityId" : null,
+                "abilityIncrease" : 0,
+                "armorClass" : 0,
+                "attackBonus" : 0,
+                "basicAttackDamage" : 0,
+                "rageDamage" : 0,
+                "speed" : 0,
+                "spellIds" : [ ],
+                "spellAlternatives" : [ ],
+                "features" : [ ]
+              }
+            }, {
+              "classId" : "cleric",
+              "sourceRequestId" : null,
+              "nodeId" : "potency-6",
+              "branchName" : "Sacred Flame",
+              "name" : "Sacred Flame: Counterplay",
+              "description" : "Once per short rest, use your reaction when a visible enemy begins casting within 60 ft to identify its visible target or area with an Arcana check set by the GM. This does not interrupt the spell. The GM resolves this feat; the app tracks its rest use.\nNo new spell learned; no unlearned predefined alternatives: Hold Person",
+              "imagePath" : null,
+              "level" : 6,
+              "historical" : false,
+              "exclusiveWith" : [ ],
+              "reward" : {
+                "hitPoints" : 0,
+                "mana" : 0,
+                "abilityId" : null,
+                "abilityIncrease" : 0,
+                "armorClass" : 0,
+                "attackBonus" : 0,
+                "basicAttackDamage" : 0,
+                "rageDamage" : 0,
+                "speed" : 5,
+                "spellIds" : [ ],
+                "spellAlternatives" : [ ],
+                "features" : [ {
+                  "level" : 4,
+                  "name" : "Sacred Flame: Counterplay",
+                  "description" : "Once per short rest, use your reaction when a visible enemy begins casting within 60 ft to identify its visible target or area with an Arcana check set by the GM. This does not interrupt the spell. The GM resolves this feat; the app tracks its rest use.",
+                  "subclass" : null,
+                  "usesPerRest" : 1,
+                  "shortRestRecharge" : true
+                } ]
+              }
+            } ]
+          },
           "stats" : {
             "custom" : { },
             "strength" : 8,
@@ -13198,6 +13333,27 @@
             },
             "equipped" : false,
             "quantity" : 1
+          }, {
+            "itemId" : "coin",
+            "condition" : {
+              "durability" : 100
+            },
+            "equipped" : false,
+            "quantity" : 11
+          }, {
+            "itemId" : "item-snake-ring",
+            "condition" : {
+              "durability" : 100
+            },
+            "equipped" : false,
+            "quantity" : 1
+          }, {
+            "itemId" : "item-snake-morningstar-2",
+            "condition" : {
+              "durability" : 100
+            },
+            "equipped" : false,
+            "quantity" : 1
           } ],
           "spells" : [ {
             "spellId" : "sacred-flame",
@@ -13251,55 +13407,104 @@
             "spellId" : "dispel-magic",
             "rank" : 3,
             "active" : false
+          }, {
+            "spellId" : "spare-the-dying",
+            "rank" : 0,
+            "active" : true
+          }, {
+            "spellId" : "shield-of-faith",
+            "rank" : 1,
+            "active" : true
+          }, {
+            "spellId" : "first-miracle",
+            "rank" : 1,
+            "active" : true
+          }, {
+            "spellId" : "aid",
+            "rank" : 2,
+            "active" : true
+          }, {
+            "spellId" : "prayer-of-healing",
+            "rank" : 2,
+            "active" : true
+          }, {
+            "spellId" : "divine-embrace",
+            "rank" : 2,
+            "active" : true
+          }, {
+            "spellId" : "hope-never-dies",
+            "rank" : 3,
+            "active" : true
           } ],
           "personalFeatures" : [ ],
-          "passwordHash" : null,
-          "passwordSalt" : null,
-          "imagePath" : null,
-          "playerName" : "Unassigned",
+          "passwordHash" : "8275bf27476f90e669476c921a36aad00a5402c558c40f2fddd9a986a486b565",
+          "passwordSalt" : "56862be59290d5b14ebb5bc3afbdc5e0",
+          "imagePath" : "images/players/player-tasha.jpg",
+          "playerName" : "Tatuli",
           "ownerUsername" : "",
-          "description" : "",
-          "maxHitPoints" : 30,
-          "currentHitPoints" : 26,
+          "description" : "Tiefling cleric. Casts with spell slots (level 5: 4 × 1st, 3 × 2nd, 2 × 3rd), recovered on a long rest.\n\nPassives:\n• Healing Bonus: +2 HP on every healing spell she casts (the DM adds it; the app's flat healing values already use her numbers without it).\n• Passive Perception: 14\n• Passive Insight: 16\n• Passive Investigation: 9\n\nOnce per long rest: Divine Embrace.",
+          "maxHitPoints" : 45,
+          "currentHitPoints" : 36,
           "maxMana" : 0,
           "currentMana" : 0,
           "activeEffects" : [ {
-            "effectId" : "disadvantage",
-            "name" : "Disadvantage",
+            "effectId" : "effect-charity",
+            "name" : "charity",
             "description" : null,
-            "remainingRounds" : 3,
+            "remainingRounds" : 2,
+            "damagePerRound" : 0,
+            "healingPerRound" : 1,
+            "source" : "GM",
+            "expired" : false
+          }, {
+            "effectId" : "effect-missing-shoes",
+            "name" : "missing shoes",
+            "description" : null,
+            "remainingRounds" : 999,
             "damagePerRound" : 0,
             "healingPerRound" : 0,
-            "source" : "DM",
+            "source" : "GM",
             "expired" : false
           } ],
-          "subclass" : null,
-          "backstory" : null,
-          "castingResource" : null,
-          "spellSlots" : [ ],
+          "subclass" : "",
+          "backstory" : "ორივე ტიფლინგ მშობელს მძიმე ბედი ჰქონდა და უწევდათ თავის გატანა ქურდობებით\nარსებობდა ჭორი, რომ ერთერთმა ძარცვის მსხვერპლმა ადგილობრივ ჯადოქართან\nდააწყევლინა ჩემი ოჯახი და კიდევ უფრო გააუბედურა.დედაჩემს რთული მშობიარობა\nქონდა და გავჩნდით სამი ტყუპი მე, ჩემი და და ჩემი ძმა.\n1 წელიც არ გვქონდა შესრულებული როდესაც, გარდაიცვალა ძმა გაურკვეველი\nდაავადებით, ჩემი და კი ერთ ღამეს გაქრა და მისი კვალი აღარსად გვინახავს.\nოჯახმა სულიერ და ფინანსურ წნეხს ვერ გაუძლო რამაც მამა ციხემდე მიიყვანა\nდედჩემმა კი გადაწყვიტა დავესვი ადამიანების სოფლის ისეთ ოჯახის კართან\nრომელის მიმართ ცოდვა არ ჰქონდათ ჩადენილი ეგონა, რომ მხოლოდ ამით შეეძლო\nავრიდებინე წყევლას.\nსიმართლე ვთქვა მათი სახეები აღარც მახსოვს მხოლოდ მათი რქები დედაჩემს ყურებს\nუკან ქონდა გადაწეული სპირალივით მამაჩემს კი ზემოთ ამართული თუმცა სულ\nდატეხილი ალბათ ჩემნაირი რქები ექნებოდა მისი ცხოვრების წესი, რომ არა.\nადამიანების ოჯახებისთვის აღმოვჩნდი ის ნანატრი ბავშვი, რომელსაც წლები\nთხოვდნენ ღმერს. არ ადარდებდათ არც ჩემი ფერი არც ჩემი რქები.\nჩემი ადამიანი დედა ტყავზე მუშაობს ხოლო მამაჩემი პურის მცხობელია ამიტომაც მათ\nყველა იცნობენ და პატივს სცემენ.\nმათ ხელგაშლილობა და თანაგრძნობა მასწავლეს, მამა თუ ვინმეს პურის ფული არ აქვს\nჩუქნის და გლეხებს რომლებსაც ულევი შრომისგან ფეხსაცმელები უფუჭდებათ\nდედაჩემი უფასოდ უკერავს.\nალერსში და სიკეთეში გავიზარდე, მშობლების მოპოვებული პატივის ცემით\nვსარგებლობდი და ჩემს სოფელში ყველა მეგობრულად განჭყობილი იყო ჩემს მიმართ\nთუმცა ვხვდებოდი, რომ როგორც ჩემმა მშობლებმა დაიმსახურეს სოფლის სიყვარული\nმეც რაიმე გზა უნდა მეპოვა რითიც ვიზავდი ამას. ყოველ ღამე ვლოცულობდი, რომ\nმომცემოდა ძალა რითიც შევძლებდი ხალხის დახმარებას.\nერთ ღამესაც სოფელის რამოდენიმე სახლის გაძარცვა დააპირეს ტიფლინგებმა. ღამე\nგვიანობამდე ვჩერდებოდი, რადგან ადამიანებთან შედარებით სიბნელე არ მიშლიდა\nხელს ამიტომ დავინახე, რომ სახლში შემოსული მძარცველი უკან გაიპარა ისე, რომ\nარაფერი არ წაუღია...\nამის დანახვასთან ერთად გავიგე უბნის ძაღლის კივილი გავვარდი და დავინახე, რომ\nდაშნით იყო დაჭრილი, ხელში ავიყვანე და დავიწყე ვედრება იქნებ რამით გადამერჩინა\nძაღლი ამ მომენტში ვიგრძენი, რომ რაღაც ზეციური ძალის დახმარებით, მაგიური\nენერგიით შევუხორცე ჭრილობა სასიკვდილოდ გაწირულ ცხოველს.\nამ შემთხვევამ შეცვალა ჩემი ცხოვრება. მშობლები ამის გაგებისთანავე უსიტყვოდ\nდამეხმარნენ შემესწავლა ღვთისგან ბოძებული ძალის შესახებ თუმცა სოფელის\nეკლესიაში საკმარისი ინფორმაცია არ იყო ამიტომ გადავწყვიტე ვიმოგზაურო\nქალაქებში სადაც მოვიძიებ ინფორმაციას ჩემს ხვედრზე და შევძლებ გასაჭირში მყოფ\nყველანაირი სიცოცხლის დახმარებას",
+          "castingResource" : "SPELL_SLOTS",
+          "spellSlots" : [ {
+            "level" : 1,
+            "max" : 4,
+            "current" : 1
+          }, {
+            "level" : 2,
+            "max" : 3,
+            "current" : 3
+          }, {
+            "level" : 3,
+            "max" : 3,
+            "current" : 3
+          } ],
           "knownBlueprints" : [ ],
           "furnaceFuel" : 0,
           "cooldowns" : { },
           "skills" : {
             "custom" : { },
             "acrobatics" : -1,
-            "animalHandling" : 2,
-            "arcana" : -1,
-            "athletics" : -1,
-            "deception" : 2,
-            "history" : -1,
-            "insight" : 2,
-            "intimidation" : 2,
-            "investigation" : -1,
-            "medicine" : 2,
-            "nature" : -1,
-            "perception" : 2,
-            "performance" : 2,
-            "persuasion" : 2,
-            "religion" : -1,
+            "animalHandling" : 1,
+            "arcana" : 2,
+            "athletics" : 0,
+            "deception" : -2,
+            "history" : 0,
+            "insight" : 1,
+            "intimidation" : -1,
+            "investigation" : 0,
+            "medicine" : 5,
+            "nature" : 0,
+            "perception" : 1,
+            "performance" : 1,
+            "persuasion" : 3,
+            "religion" : 5,
             "sleightOfHand" : -1,
             "stealth" : -1,
-            "survival" : 2
+            "survival" : 1
           },
           "sheet" : {
             "armorClass" : null,
@@ -13308,7 +13513,7 @@
             "proficiencyBonus" : null,
             "passivePerception" : null,
             "savingThrowProficiencies" : [ ],
-            "hitDice" : null,
+            "hitDice" : "",
             "temporaryHitPoints" : 0,
             "deathSaveSuccesses" : 0,
             "deathSaveFailures" : 0,
@@ -13319,12 +13524,12 @@
             "copper" : 0,
             "silver" : 0,
             "electrum" : 0,
-            "gold" : null,
+            "gold" : 0,
             "platinum" : 0,
             "extraAttacks" : [ ],
-            "proficienciesAndLanguages" : null,
-            "extraFeatures" : null,
-            "notes" : null
+            "proficienciesAndLanguages" : "",
+            "extraFeatures" : "",
+            "notes" : ""
           },
           "featureUses" : { }
         },
@@ -13334,8 +13539,8 @@
         },
         "inventory" : [ ],
         "combat" : {
-          "maxHitPoints" : 30,
-          "currentHitPoints" : 16,
+          "maxHitPoints" : 45,
+          "currentHitPoints" : 36,
           "maxMana" : 0,
           "currentMana" : 0,
           "gold" : 0,
@@ -13351,20 +13556,50 @@
           "conditions" : [ ],
           "notes" : null,
           "inInitiative" : true,
-          "walkSpeed" : 30,
+          "walkSpeed" : 35,
           "climbSpeed" : 0,
           "swimSpeed" : 0,
           "speedSeeded" : true,
           "movementUsed" : 0,
           "deathSaveSuccesses" : 0,
-          "activeEffects" : [ ],
+          "activeEffects" : [ {
+            "effectId" : "effect-charity",
+            "name" : "charity",
+            "description" : null,
+            "remainingRounds" : 2,
+            "damagePerRound" : 0,
+            "healingPerRound" : 1,
+            "source" : "GM",
+            "expired" : false
+          }, {
+            "effectId" : "effect-missing-shoes",
+            "name" : "missing shoes",
+            "description" : null,
+            "remainingRounds" : 999,
+            "damagePerRound" : 0,
+            "healingPerRound" : 0,
+            "source" : "GM",
+            "expired" : false
+          } ],
           "cooldowns" : { },
           "featureUses" : { },
-          "resistances" : [ ],
+          "resistances" : [ "fire" ],
           "enduranceFeature" : null,
-          "featureSpeedBonus" : 0,
-          "castingResource" : null,
-          "spellSlots" : [ ],
+          "featureSpeedBonus" : 5,
+          "castingResource" : "SPELL_SLOTS",
+          "spellSlots" : [ {
+            "level" : 1,
+            "max" : 4,
+            "current" : 1
+          }, {
+            "level" : 2,
+            "max" : 3,
+            "current" : 3
+          }, {
+            "level" : 3,
+            "max" : 3,
+            "current" : 3
+          } ],
           "actingThisRound" : true
         },
         "instanceId" : "e991d5f1-ce74-4b63-b543-13ac6efc9fee",
@@ -13592,7 +13827,7 @@
           "conditions" : [ ],
           "notes" : null,
           "inInitiative" : true,
-          "walkSpeed" : 30,
+          "walkSpeed" : 40,
           "climbSpeed" : 0,
           "swimSpeed" : 0,
           "speedSeeded" : true,
@@ -13601,9 +13836,9 @@
           "activeEffects" : [ ],
           "cooldowns" : { },
           "featureUses" : { },
-          "resistances" : [ ],
-          "enduranceFeature" : null,
-          "featureSpeedBonus" : 0,
+          "resistances" : [ "necrotic" ],
+          "enduranceFeature" : "undying",
+          "featureSpeedBonus" : 10,
           "castingResource" : null,
           "spellSlots" : [ ],
           "actingThisRound" : true
@@ -13953,9 +14188,144 @@
           "name" : "Zoinks - El Cucaratcha",
           "classId" : "rogue",
           "raceId" : "human",
-          "level" : 5,
-          "xp" : 45,
-          "upgrades" : null,
+          "level" : 6,
+          "xp" : 60,
+          "upgrades" : {
+            "earned" : 5,
+            "unlocks" : [ {
+              "classId" : "rogue",
+              "sourceRequestId" : null,
+              "nodeId" : "potency-1",
+              "branchName" : "Shadowblade",
+              "name" : "Cunning Action",
+              "description" : "Dash, Disengage or Hide as a bonus action.\nClass training. If already known, this feat is not granted a second time.",
+              "imagePath" : null,
+              "level" : 5,
+              "historical" : true,
+              "exclusiveWith" : [ ],
+              "reward" : {
+                "hitPoints" : 0,
+                "mana" : 0,
+                "abilityId" : null,
+                "abilityIncrease" : 0,
+                "armorClass" : 0,
+                "attackBonus" : 0,
+                "basicAttackDamage" : 0,
+                "rageDamage" : 0,
+                "speed" : 0,
+                "spellIds" : [ ],
+                "spellAlternatives" : [ ],
+                "features" : [ ]
+              }
+            }, {
+              "classId" : "rogue",
+              "sourceRequestId" : null,
+              "nodeId" : "potency-2",
+              "branchName" : "Shadowblade",
+              "name" : "Uncanny Dodge",
+              "description" : "Use your reaction to halve the damage of an attack from an attacker you can see.\nClass training. If already known, this feat is not granted a second time.",
+              "imagePath" : null,
+              "level" : 5,
+              "historical" : true,
+              "exclusiveWith" : [ ],
+              "reward" : {
+                "hitPoints" : 0,
+                "mana" : 0,
+                "abilityId" : null,
+                "abilityIncrease" : 0,
+                "armorClass" : 0,
+                "attackBonus" : 0,
+                "basicAttackDamage" : 0,
+                "rageDamage" : 0,
+                "speed" : 0,
+                "spellIds" : [ ],
+                "spellAlternatives" : [ ],
+                "features" : [ ]
+              }
+            }, {
+              "classId" : "rogue",
+              "sourceRequestId" : null,
+              "nodeId" : "resilience-1",
+              "branchName" : "Escape Artist",
+              "name" : "Roguish Archetype",
+              "description" : "Choose the archetype that defines your roguish expertise.\nClass training. If already known, this feat is not granted a second time.",
+              "imagePath" : null,
+              "level" : 5,
+              "historical" : true,
+              "exclusiveWith" : [ ],
+              "reward" : {
+                "hitPoints" : 0,
+                "mana" : 0,
+                "abilityId" : null,
+                "abilityIncrease" : 0,
+                "armorClass" : 0,
+                "attackBonus" : 0,
+                "basicAttackDamage" : 0,
+                "rageDamage" : 0,
+                "speed" : 0,
+                "spellIds" : [ ],
+                "spellAlternatives" : [ ],
+                "features" : [ ]
+              }
+            }, {
+              "classId" : "rogue",
+              "sourceRequestId" : null,
+              "nodeId" : "@historical-level-5",
+              "branchName" : "Existing training",
+              "name" : "Uncanny Dodge",
+              "description" : "Already included in this character. No rewards are applied again.\nKnown abilities: anchor-round, crushing-shot, gravitic-shift, gravity-round, singularity-round",
+              "imagePath" : null,
+              "level" : 5,
+              "historical" : true,
+              "exclusiveWith" : [ ],
+              "reward" : {
+                "hitPoints" : 0,
+                "mana" : 0,
+                "abilityId" : null,
+                "abilityIncrease" : 0,
+                "armorClass" : 0,
+                "attackBonus" : 0,
+                "basicAttackDamage" : 0,
+                "rageDamage" : 0,
+                "speed" : 0,
+                "spellIds" : [ ],
+                "spellAlternatives" : [ ],
+                "features" : [ ]
+              }
+            }, {
+              "classId" : "rogue",
+              "sourceRequestId" : null,
+              "nodeId" : "potency-3",
+              "branchName" : "Shadowblade",
+              "name" : "Shadowblade: Momentum",
+              "description" : "Once per short rest, after helping an ally succeed on a check, let that ally move 5 ft to clear supported ground without provoking from the creature you distracted. Uses your reaction. The GM resolves this feat; the app tracks its rest use.",
+              "imagePath" : null,
+              "level" : 6,
+              "historical" : false,
+              "exclusiveWith" : [ ],
+              "reward" : {
+                "hitPoints" : 0,
+                "mana" : 0,
+                "abilityId" : null,
+                "abilityIncrease" : 0,
+                "armorClass" : 0,
+                "attackBonus" : 1,
+                "basicAttackDamage" : 0,
+                "rageDamage" : 0,
+                "speed" : 0,
+                "spellIds" : [ ],
+                "spellAlternatives" : [ ],
+                "features" : [ {
+                  "level" : 3,
+                  "name" : "Shadowblade: Momentum",
+                  "description" : "Once per short rest, after helping an ally succeed on a check, let that ally move 5 ft to clear supported ground without provoking from the creature you distracted. Uses your reaction. The GM resolves this feat; the app tracks its rest use.",
+                  "subclass" : null,
+                  "usesPerRest" : 1,
+                  "shortRestRecharge" : true
+                } ]
+              }
+            } ]
+          },
           "stats" : {
             "custom" : { },
             "strength" : 15,
@@ -14014,55 +14384,117 @@
             },
             "equipped" : false,
             "quantity" : 1
+          }, {
+            "itemId" : "sixfold-cartridge",
+            "condition" : {
+              "durability" : 100
+            },
+            "equipped" : false,
+            "quantity" : 9
+          }, {
+            "itemId" : "coin",
+            "condition" : {
+              "durability" : 0
+            },
+            "equipped" : false,
+            "quantity" : 6
+          }, {
+            "itemId" : "item-7d80a155",
+            "condition" : {
+              "durability" : 100
+            },
+            "equipped" : false,
+            "quantity" : 1
+          }, {
+            "itemId" : "item-bread-crumbs",
+            "condition" : {
+              "durability" : 100
+            },
+            "equipped" : false,
+            "quantity" : 1
+          }, {
+            "itemId" : "halberd",
+            "condition" : {
+              "durability" : 100
+            },
+            "equipped" : false,
+            "quantity" : 1
+          }, {
+            "itemId" : "item-umbrella",
+            "condition" : {
+              "durability" : 100
+            },
+            "equipped" : false,
+            "quantity" : 1
           } ],
-          "spells" : [ ],
+          "spells" : [ {
+            "spellId" : "gravity-round",
+            "rank" : 0,
+            "active" : true
+          }, {
+            "spellId" : "crushing-shot",
+            "rank" : 0,
+            "active" : true
+          }, {
+            "spellId" : "singularity-round",
+            "rank" : 0,
+            "active" : true
+          }, {
+            "spellId" : "anchor-round",
+            "rank" : 0,
+            "active" : true
+          }, {
+            "spellId" : "gravitic-shift",
+            "rank" : 0,
+            "active" : true
+          } ],
           "personalFeatures" : [ ],
-          "passwordHash" : null,
-          "passwordSalt" : null,
-          "imagePath" : null,
-          "playerName" : "Unassigned",
+          "passwordHash" : "582a43d1cbf7869c8f1212daae37b62240094b852fba7a308b1ac70ac6b124b6",
+          "passwordSalt" : "f9226bf80dfa0ef0e7764b8e7ccc8084",
+          "imagePath" : "images/players/player-cucaratcha.jpg",
+          "playerName" : "Zura",
           "ownerUsername" : "",
-          "description" : "",
-          "maxHitPoints" : 30,
-          "currentHitPoints" : 11,
-          "maxMana" : 0,
-          "currentMana" : 0,
+          "description" : "Bounty hunter. Always finishes the hunt.\n\nResources:\n• Mana = revolver chambers. Max 6. Every Sixfold Judgment shot costs 1. The Gravitic Anchor Node refills all six chambers during a long rest — nobody can reload it by hand.\n• Singularity Round: 1 per short rest. Anchor Round: 1 per long rest. Their cooldowns are set to 100 rounds so they cannot be used again in the same fight.\n• Shot save DC (Crushing / Anchor): 13 (8 + proficiency 3 + DEX 2).\n\nPassives:\n• Sneak Attack (rogue, level 5): +3d6 once per turn on a hit with advantage, or when an ally stands next to the target.\n• Bound artifacts — the Sixfold Judgment only works while the Gravitic Anchor Node is attached to him.",
+          "maxHitPoints" : 45,
+          "currentHitPoints" : 29,
+          "maxMana" : 7,
+          "currentMana" : 6,
           "activeEffects" : [ {
-            "effectId" : "advantage_on_attack",
-            "name" : "Advantage on Attack",
+            "effectId" : "effect-missing-left-shoe",
+            "name" : "missing left shoe",
             "description" : null,
-            "remainingRounds" : 3,
+            "remainingRounds" : 999,
             "damagePerRound" : 0,
             "healingPerRound" : 0,
-            "source" : "DM",
+            "source" : "GM",
             "expired" : false
           } ],
-          "subclass" : null,
-          "backstory" : null,
-          "castingResource" : null,
+          "subclass" : "",
+          "backstory" : "A bounty hunter in a world ruled by corporations, cybernetics, and violence. He wasn't famous, nor was he trying to be. He took contracts, tracked his targets, collected his pay, and moved on to the next job. He had a reputation for always finishing the hunt, whether it took days or months.\n\nWhen he crossed into this world, his cybernetics transformed into magical relics. His combat implants became enchanted artifacts, his trusted revolver still carried only six bullets — though no one could explain how they replenished after periods of rest — and his monokatana stayed the same.\n\nThe implant along his spine changed the most. What had once been a military combat enhancement became a magical relic known as the Gravitic Anchor Node — a spine of arcane cores that lets him manipulate his own gravity. He doesn't understand how it works, only that it feels strangely familiar, as if technology and magic are simply different languages describing the same thing.\n\n\nThe Sixfold Judgment\n\nAn ancient-looking six-shot revolver forged from black steel and silver, covered in faint violet runes. It has no visible mechanism for loading ammunition.\n\nThe revolver is magically linked to the Gravitic Anchor Node implanted along Kael's spine. The Node condenses gravitational energy into six arcane rounds, one for each chamber.\n\nWhen fires, the Node expends part of its stored power to create devastating gravity-infused bullets.\n\nPossible Shot Effects (choose one when firing)\nGravity Round – A normal shot that deals force damage instead of piercing.\nCrushing Shot – The bullet erupts with gravitational force, forcing the target to make a Strength save or be knocked prone.\nSingularity Round (1/Short Rest) – On impact, a tiny gravity well forms, pulling creatures within 10 feet toward the target before collapsing.\nAnchor Round (1/Long Rest) – The target's gravity dramatically increases, reducing its movement speed to 0 until the start of your next turn if it fails a Strength save.\nReloading\n\nThe revolver can never hold more than six rounds. ",
+          "castingResource" : "MANA",
           "spellSlots" : [ ],
           "knownBlueprints" : [ ],
           "furnaceFuel" : 0,
           "cooldowns" : { },
           "skills" : {
             "custom" : { },
-            "acrobatics" : 2,
-            "animalHandling" : -1,
-            "arcana" : -1,
+            "acrobatics" : 3,
+            "animalHandling" : -2,
+            "arcana" : 0,
             "athletics" : 2,
-            "deception" : -1,
+            "deception" : 1,
             "history" : -1,
-            "insight" : -1,
-            "intimidation" : -1,
-            "investigation" : -1,
+            "insight" : 1,
+            "intimidation" : 1,
+            "investigation" : 2,
             "medicine" : -1,
-            "nature" : -1,
-            "perception" : -1,
-            "performance" : -1,
-            "persuasion" : -1,
-            "religion" : -1,
-            "sleightOfHand" : 2,
-            "stealth" : 2,
+            "nature" : -3,
+            "perception" : 2,
+            "performance" : 0,
+            "persuasion" : 0,
+            "religion" : -2,
+            "sleightOfHand" : 5,
+            "stealth" : 3,
             "survival" : -1
           },
           "sheet" : {
@@ -14072,7 +14504,7 @@
             "proficiencyBonus" : null,
             "passivePerception" : null,
             "savingThrowProficiencies" : [ ],
-            "hitDice" : null,
+            "hitDice" : "",
             "temporaryHitPoints" : 0,
             "deathSaveSuccesses" : 0,
             "deathSaveFailures" : 0,
@@ -14083,12 +14515,12 @@
             "copper" : 0,
             "silver" : 0,
             "electrum" : 0,
-            "gold" : null,
+            "gold" : 0,
             "platinum" : 0,
             "extraAttacks" : [ ],
-            "proficienciesAndLanguages" : null,
-            "extraFeatures" : null,
-            "notes" : null
+            "proficienciesAndLanguages" : "",
+            "extraFeatures" : "",
+            "notes" : ""
           },
           "featureUses" : { }
         },
@@ -14098,10 +14530,10 @@
         },
         "inventory" : [ ],
         "combat" : {
-          "maxHitPoints" : 30,
-          "currentHitPoints" : 12,
-          "maxMana" : 0,
-          "currentMana" : 0,
+          "maxHitPoints" : 45,
+          "currentHitPoints" : 29,
+          "maxMana" : 7,
+          "currentMana" : 6,
           "gold" : 0,
           "initiative" : 18,
           "deathSaveFailures" : 0,
@@ -14121,13 +14553,22 @@
           "speedSeeded" : true,
           "movementUsed" : 0,
           "deathSaveSuccesses" : 0,
-          "activeEffects" : [ ],
+          "activeEffects" : [ {
+            "effectId" : "effect-missing-left-shoe",
+            "name" : "missing left shoe",
+            "description" : null,
+            "remainingRounds" : 999,
+            "damagePerRound" : 0,
+            "healingPerRound" : 0,
+            "source" : "GM",
+            "expired" : false
+          } ],
           "cooldowns" : { },
           "featureUses" : { },
           "resistances" : [ ],
           "enduranceFeature" : null,
           "featureSpeedBonus" : 0,
-          "castingResource" : null,
+          "castingResource" : "MANA",
           "spellSlots" : [ ],
           "actingThisRound" : true
         },
