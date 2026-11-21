@@ -4714,448 +4714,7 @@
       "passable" : true,
       "terrain" : "DIFFICULT",
       "effect" : null,
-      "occupants" : [ {
-        "kind" : "player",
-        "character" : {
-          "id" : "player-balthazar",
-          "name" : "Balthazar Boombard",
-          "classId" : "bard",
-          "raceId" : "human",
-          "level" : 6,
-          "xp" : 90,
-          "upgrades" : {
-            "earned" : 5,
-            "unlocks" : [ {
-              "classId" : "bard",
-              "sourceRequestId" : null,
-              "nodeId" : "potency-1",
-              "branchName" : "Virtuoso",
-              "name" : "Virtuoso 1",
-              "description" : "A step along the Virtuoso path. The GM can replace these starter rewards.",
-              "imagePath" : null,
-              "level" : 5,
-              "historical" : true,
-              "exclusiveWith" : [ ],
-              "reward" : {
-                "hitPoints" : 0,
-                "mana" : 0,
-                "abilityId" : null,
-                "abilityIncrease" : 0,
-                "armorClass" : 0,
-                "attackBonus" : 0,
-                "basicAttackDamage" : 0,
-                "rageDamage" : 0,
-                "speed" : 0,
-                "spellIds" : [ ],
-                "spellAlternatives" : [ ],
-                "features" : [ ]
-              }
-            }, {
-              "classId" : "bard",
-              "sourceRequestId" : null,
-              "nodeId" : "potency-2",
-              "branchName" : "Virtuoso",
-              "name" : "Bard College",
-              "description" : "Already included in this character. No rewards are applied again.\nBard College\nAlready included in this character. No rewards are applied again.\nKnown abilities: charm-person, dispel-magic, faerie-fire, haste, healing-word, hold-person, invisibility, light, minor-illusion, prestidigitation, thunderwave",
-              "imagePath" : null,
-              "level" : 3,
-              "historical" : true,
-              "exclusiveWith" : [ ],
-              "reward" : {
-                "hitPoints" : 0,
-                "mana" : 0,
-                "abilityId" : null,
-                "abilityIncrease" : 0,
-                "armorClass" : 0,
-                "attackBonus" : 0,
-                "basicAttackDamage" : 0,
-                "rageDamage" : 0,
-                "speed" : 0,
-                "spellIds" : [ ],
-                "spellAlternatives" : [ ],
-                "features" : [ ]
-              }
-            }, {
-              "classId" : "bard",
-              "sourceRequestId" : null,
-              "nodeId" : "potency-3",
-              "branchName" : "Virtuoso",
-              "name" : "Virtuoso: Momentum",
-              "description" : "Already included in this character. No rewards are applied again.\n\nAlready included in this character. No rewards are applied again.\nKnown abilities: charm-person, dispel-magic, faerie-fire, haste, healing-word, hold-person, invisibility, light, minor-illusion, prestidigitation, thunderwave",
-              "imagePath" : null,
-              "level" : 4,
-              "historical" : true,
-              "exclusiveWith" : [ ],
-              "reward" : {
-                "hitPoints" : 0,
-                "mana" : 0,
-                "abilityId" : null,
-                "abilityIncrease" : 0,
-                "armorClass" : 0,
-                "attackBonus" : 0,
-                "basicAttackDamage" : 0,
-                "rageDamage" : 0,
-                "speed" : 0,
-                "spellIds" : [ ],
-                "spellAlternatives" : [ ],
-                "features" : [ ]
-              }
-            }, {
-              "classId" : "bard",
-              "sourceRequestId" : null,
-              "nodeId" : "potency-6",
-              "branchName" : "Virtuoso",
-              "name" : "Virtuoso: Counterplay",
-              "description" : "Already included in this character. No rewards are applied again.\n\nAlready included in this character. No rewards are applied again.\nKnown abilities: charm-person, dispel-magic, faerie-fire, haste, healing-word, hold-person, invisibility, light, minor-illusion, prestidigitation, thunderwave",
-              "imagePath" : null,
-              "level" : 5,
-              "historical" : true,
-              "exclusiveWith" : [ ],
-              "reward" : {
-                "hitPoints" : 0,
-                "mana" : 0,
-                "abilityId" : null,
-                "abilityIncrease" : 0,
-                "armorClass" : 0,
-                "attackBonus" : 0,
-                "basicAttackDamage" : 0,
-                "rageDamage" : 0,
-                "speed" : 0,
-                "spellIds" : [ ],
-                "spellAlternatives" : [ ],
-                "features" : [ ]
-              }
-            }, {
-              "classId" : "bard",
-              "sourceRequestId" : null,
-              "nodeId" : "resilience-1",
-              "branchName" : "Inspiring Voice",
-              "name" : "Song of Rest (d6)",
-              "description" : "Allies who spend Hit Dice during a short rest while hearing you regain an extra d6 hit points.\nClass training. If already known, this feat is not granted a second time.",
-              "imagePath" : null,
-              "level" : 6,
-              "historical" : false,
-              "exclusiveWith" : [ ],
-              "reward" : {
-                "hitPoints" : 3,
-                "mana" : 0,
-                "abilityId" : null,
-                "abilityIncrease" : 0,
-                "armorClass" : 0,
-                "attackBonus" : 0,
-                "basicAttackDamage" : 0,
-                "rageDamage" : 0,
-                "speed" : 0,
-                "spellIds" : [ "mage-hand" ],
-                "spellAlternatives" : [ ],
-                "features" : [ {
-                  "level" : 2,
-                  "name" : "Song of Rest (d6)",
-                  "description" : "Allies who spend Hit Dice during a short rest while hearing you regain an extra d6 hit points.\nClass training. If already known, this feat is not granted a second time.",
-                  "subclass" : null,
-                  "usesPerRest" : 0,
-                  "shortRestRecharge" : false
-                } ]
-              }
-            } ]
-          },
-          "stats" : {
-            "custom" : { },
-            "strength" : 8,
-            "dexterity" : 15,
-            "constitution" : 15,
-            "intelligence" : 8,
-            "wisdom" : 8,
-            "charisma" : 15
-          },
-          "items" : [ {
-            "itemId" : "thunderkiss",
-            "condition" : {
-              "durability" : 100
-            },
-            "equipped" : true,
-            "quantity" : 1
-          }, {
-            "itemId" : "rapier",
-            "condition" : {
-              "durability" : 100
-            },
-            "equipped" : true,
-            "quantity" : 1
-          }, {
-            "itemId" : "leather-armor",
-            "condition" : {
-              "durability" : 100
-            },
-            "equipped" : true,
-            "quantity" : 1
-          }, {
-            "itemId" : "dagger",
-            "condition" : {
-              "durability" : 100
-            },
-            "equipped" : false,
-            "quantity" : 1
-          }, {
-            "itemId" : "component-pouch",
-            "condition" : {
-              "durability" : 100
-            },
-            "equipped" : false,
-            "quantity" : 1
-          }, {
-            "itemId" : "potion-of-healing",
-            "condition" : {
-              "durability" : 100
-            },
-            "equipped" : false,
-            "quantity" : 1
-          }, {
-            "itemId" : "waterskin",
-            "condition" : {
-              "durability" : 100
-            },
-            "equipped" : false,
-            "quantity" : 1
-          }, {
-            "itemId" : "coin",
-            "condition" : {
-              "durability" : 0
-            },
-            "equipped" : false,
-            "quantity" : 9
-          }, {
-            "itemId" : "item-35669c0a",
-            "condition" : {
-              "durability" : 100
-            },
-            "equipped" : false,
-            "quantity" : 1
-          }, {
-            "itemId" : "item-zauberflute",
-            "condition" : {
-              "durability" : 100
-            },
-            "equipped" : false,
-            "quantity" : 1
-          } ],
-          "spells" : [ {
-            "spellId" : "minor-illusion",
-            "rank" : 0,
-            "active" : true
-          }, {
-            "spellId" : "prestidigitation",
-            "rank" : 0,
-            "active" : true
-          }, {
-            "spellId" : "light",
-            "rank" : 0,
-            "active" : true
-          }, {
-            "spellId" : "charm-person",
-            "rank" : 1,
-            "active" : true
-          }, {
-            "spellId" : "healing-word",
-            "rank" : 1,
-            "active" : true
-          }, {
-            "spellId" : "thunderwave",
-            "rank" : 1,
-            "active" : true
-          }, {
-            "spellId" : "faerie-fire",
-            "rank" : 1,
-            "active" : true
-          }, {
-            "spellId" : "invisibility",
-            "rank" : 2,
-            "active" : true
-          }, {
-            "spellId" : "hold-person",
-            "rank" : 2,
-            "active" : true
-          }, {
-            "spellId" : "haste",
-            "rank" : 3,
-            "active" : true
-          }, {
-            "spellId" : "dispel-magic",
-            "rank" : 3,
-            "active" : false
-          }, {
-            "spellId" : "mage-hand",
-            "rank" : 0,
-            "active" : true
-          } ],
-          "personalFeatures" : [ {
-            "level" : 5,
-            "name" : "Encore",
-            "description" : "Nonmagical reaction immediately after another conscious ally within 60 ft spends Balthazar's Bardic Inspiration die and succeeds on the roll. The ally regains HP equal to Balthazar's proficiency bonus (3 at level 5). Once per short rest. The ally must hear him. Remove his Inspiration marker when resolving this; the GM confirms the successful roll and reaction. Cannot revive a downed ally. No spell slots, extra actions or Inspiration uses are refunded.",
-            "subclass" : "",
-            "usesPerRest" : 0,
-            "shortRestRecharge" : false
-          } ],
-          "passwordHash" : "06777036393a849e931d9b6b9019376fff572f6573469cd76574577cd84d17ce",
-          "passwordSalt" : "f80789435dd3c2bdbbc1932dd993d9d6",
-          "imagePath" : "images/players/player-balthazar.png",
-          "playerName" : "Lado",
-          "ownerUsername" : "",
-          "description" : "",
-          "maxHitPoints" : 48,
-          "currentHitPoints" : 39,
-          "maxMana" : 0,
-          "currentMana" : 0,
-          "activeEffects" : [ ],
-          "subclass" : "",
-          "backstory" : "ბალთაზარი ერთ დროს უბრალო ტავერნის მუსიკოსი იყო, სანამ შემთხვევით მისი ლუთნა ალქიმიკოსის ექსპერიმენტთან ერთად არ აფეთქდა. ადამიანების უმეტესობა ასეთ მოვლენას ტრაგედიად ჩათვლიდა. ბალთაზარმა კარიერად აქცია.\n\nმას შემდეგ ის ქალაქიდან ქალაქში მოგზაურობს, სადაც მისი წარმოდგენები თანაბრად ცნობილია როგორც საოცარი მუსიკით, ისე მცირე მასშტაბის კატასტროფებით. მისი ჯადოსნური ლუთნა, “Thunderkiss”, მელოდიებს აფეთქებად ენერგიად გარდაქმნის, ხოლო მისი ხიბლი იმდენად ძლიერია, რომ მტრები ხშირად ხვდებიან, რომ მოჯადოებულები არიან მხოლოდ მაშინ, როცა უკვე გვიანაა.\n\nხალხი მას სხვადასხვა სახელით იცნობს: ოქროსხმა, ფეიერვერკების მეფე, მუსიკალური უბედურება. თავად კი მხოლოდ ერთს ამბობს:\n\n“თუ კონცერტის შემდეგ არაფერი აფეთქდა, ესე იგი საკმარისად კარგად არ დამიკრავს.” \uD83C\uDFB5\uD83D\uDCA5",
-          "castingResource" : null,
-          "spellSlots" : [ {
-            "level" : 1,
-            "max" : 4,
-            "current" : 4
-          }, {
-            "level" : 2,
-            "max" : 3,
-            "current" : 2
-          }, {
-            "level" : 3,
-            "max" : 3,
-            "current" : 3
-          } ],
-          "knownBlueprints" : [ ],
-          "furnaceFuel" : 0,
-          "cooldowns" : {
-            "strength" : 0,
-            "dexterity" : 0,
-            "constitution" : 0,
-            "intelligence" : 0,
-            "wisdom" : 0,
-            "charisma" : 0
-          },
-          "skills" : {
-            "custom" : { },
-            "acrobatics" : 2,
-            "animalHandling" : -1,
-            "arcana" : -1,
-            "athletics" : -1,
-            "deception" : 3,
-            "history" : -1,
-            "insight" : -1,
-            "intimidation" : 1,
-            "investigation" : 1,
-            "medicine" : -1,
-            "nature" : -1,
-            "perception" : 2,
-            "performance" : 5,
-            "persuasion" : 5,
-            "religion" : -1,
-            "sleightOfHand" : 1,
-            "stealth" : 0,
-            "survival" : -1
-          },
-          "sheet" : {
-            "armorClass" : null,
-            "initiative" : null,
-            "speed" : null,
-            "proficiencyBonus" : null,
-            "passivePerception" : null,
-            "savingThrowProficiencies" : [ ],
-            "hitDice" : "",
-            "temporaryHitPoints" : 0,
-            "deathSaveSuccesses" : 0,
-            "deathSaveFailures" : 0,
-            "inspiration" : false,
-            "spellcastingAbility" : null,
-            "spellSaveDc" : null,
-            "spellAttackBonus" : null,
-            "copper" : 0,
-            "silver" : 0,
-            "electrum" : 0,
-            "gold" : 0,
-            "platinum" : 0,
-            "extraAttacks" : [ ],
-            "proficienciesAndLanguages" : "",
-            "extraFeatures" : "",
-            "notes" : ""
-          },
-          "featureUses" : {
-            "strength" : 0,
-            "dexterity" : 0,
-            "constitution" : 0,
-            "intelligence" : 0,
-            "wisdom" : 0,
-            "charisma" : 0
-          }
-        },
-        "position" : {
-          "x" : 13,
-          "y" : 8
-        },
-        "inventory" : [ ],
-        "combat" : {
-          "maxHitPoints" : 48,
-          "currentHitPoints" : 39,
-          "maxMana" : 0,
-          "currentMana" : 0,
-          "gold" : 0,
-          "initiative" : 19,
-          "deathSaveFailures" : 0,
-          "downed" : false,
-          "dead" : false,
-          "xpRewardId" : null,
-          "killXp" : 0,
-          "sharedXp" : 0,
-          "downedByPlayerId" : null,
-          "xpRewardResolved" : false,
-          "conditions" : [ ],
-          "notes" : null,
-          "inInitiative" : true,
-          "walkSpeed" : 30,
-          "climbSpeed" : 0,
-          "swimSpeed" : 0,
-          "speedSeeded" : true,
-          "movementUsed" : 0,
-          "deathSaveSuccesses" : 0,
-          "activeEffects" : [ ],
-          "cooldowns" : {
-            "strength" : 0,
-            "dexterity" : 0,
-            "constitution" : 0,
-            "intelligence" : 0,
-            "wisdom" : 0,
-            "charisma" : 0
-          },
-          "featureUses" : {
-            "strength" : 0,
-            "dexterity" : 0,
-            "constitution" : 0,
-            "intelligence" : 0,
-            "wisdom" : 0,
-            "charisma" : 0
-          },
-          "resistances" : [ ],
-          "enduranceFeature" : null,
-          "featureSpeedBonus" : 0,
-          "castingResource" : null,
-          "spellSlots" : [ {
-            "level" : 1,
-            "max" : 4,
-            "current" : 4
-          }, {
-            "level" : 2,
-            "max" : 3,
-            "current" : 2
-          }, {
-            "level" : 3,
-            "max" : 3,
-            "current" : 3
-          } ],
-          "actingThisRound" : true
-        },
-        "instanceId" : "1213a26d-a15a-4970-8fa7-015a77955ca1",
-        "symbol" : "P"
-      } ]
+      "occupants" : [ ]
     }, {
       "passable" : true,
       "terrain" : "DIFFICULT",
@@ -6110,7 +5669,448 @@
       "passable" : true,
       "terrain" : "NORMAL",
       "effect" : null,
-      "occupants" : [ ]
+      "occupants" : [ {
+        "kind" : "player",
+        "character" : {
+          "id" : "player-balthazar",
+          "name" : "Balthazar Boombard",
+          "classId" : "bard",
+          "raceId" : "human",
+          "level" : 6,
+          "xp" : 90,
+          "upgrades" : {
+            "earned" : 5,
+            "unlocks" : [ {
+              "classId" : "bard",
+              "sourceRequestId" : null,
+              "nodeId" : "potency-1",
+              "branchName" : "Virtuoso",
+              "name" : "Virtuoso 1",
+              "description" : "A step along the Virtuoso path. The GM can replace these starter rewards.",
+              "imagePath" : null,
+              "level" : 5,
+              "historical" : true,
+              "exclusiveWith" : [ ],
+              "reward" : {
+                "hitPoints" : 0,
+                "mana" : 0,
+                "abilityId" : null,
+                "abilityIncrease" : 0,
+                "armorClass" : 0,
+                "attackBonus" : 0,
+                "basicAttackDamage" : 0,
+                "rageDamage" : 0,
+                "speed" : 0,
+                "spellIds" : [ ],
+                "spellAlternatives" : [ ],
+                "features" : [ ]
+              }
+            }, {
+              "classId" : "bard",
+              "sourceRequestId" : null,
+              "nodeId" : "potency-2",
+              "branchName" : "Virtuoso",
+              "name" : "Bard College",
+              "description" : "Already included in this character. No rewards are applied again.\nBard College\nAlready included in this character. No rewards are applied again.\nKnown abilities: charm-person, dispel-magic, faerie-fire, haste, healing-word, hold-person, invisibility, light, minor-illusion, prestidigitation, thunderwave",
+              "imagePath" : null,
+              "level" : 3,
+              "historical" : true,
+              "exclusiveWith" : [ ],
+              "reward" : {
+                "hitPoints" : 0,
+                "mana" : 0,
+                "abilityId" : null,
+                "abilityIncrease" : 0,
+                "armorClass" : 0,
+                "attackBonus" : 0,
+                "basicAttackDamage" : 0,
+                "rageDamage" : 0,
+                "speed" : 0,
+                "spellIds" : [ ],
+                "spellAlternatives" : [ ],
+                "features" : [ ]
+              }
+            }, {
+              "classId" : "bard",
+              "sourceRequestId" : null,
+              "nodeId" : "potency-3",
+              "branchName" : "Virtuoso",
+              "name" : "Virtuoso: Momentum",
+              "description" : "Already included in this character. No rewards are applied again.\n\nAlready included in this character. No rewards are applied again.\nKnown abilities: charm-person, dispel-magic, faerie-fire, haste, healing-word, hold-person, invisibility, light, minor-illusion, prestidigitation, thunderwave",
+              "imagePath" : null,
+              "level" : 4,
+              "historical" : true,
+              "exclusiveWith" : [ ],
+              "reward" : {
+                "hitPoints" : 0,
+                "mana" : 0,
+                "abilityId" : null,
+                "abilityIncrease" : 0,
+                "armorClass" : 0,
+                "attackBonus" : 0,
+                "basicAttackDamage" : 0,
+                "rageDamage" : 0,
+                "speed" : 0,
+                "spellIds" : [ ],
+                "spellAlternatives" : [ ],
+                "features" : [ ]
+              }
+            }, {
+              "classId" : "bard",
+              "sourceRequestId" : null,
+              "nodeId" : "potency-6",
+              "branchName" : "Virtuoso",
+              "name" : "Virtuoso: Counterplay",
+              "description" : "Already included in this character. No rewards are applied again.\n\nAlready included in this character. No rewards are applied again.\nKnown abilities: charm-person, dispel-magic, faerie-fire, haste, healing-word, hold-person, invisibility, light, minor-illusion, prestidigitation, thunderwave",
+              "imagePath" : null,
+              "level" : 5,
+              "historical" : true,
+              "exclusiveWith" : [ ],
+              "reward" : {
+                "hitPoints" : 0,
+                "mana" : 0,
+                "abilityId" : null,
+                "abilityIncrease" : 0,
+                "armorClass" : 0,
+                "attackBonus" : 0,
+                "basicAttackDamage" : 0,
+                "rageDamage" : 0,
+                "speed" : 0,
+                "spellIds" : [ ],
+                "spellAlternatives" : [ ],
+                "features" : [ ]
+              }
+            }, {
+              "classId" : "bard",
+              "sourceRequestId" : null,
+              "nodeId" : "resilience-1",
+              "branchName" : "Inspiring Voice",
+              "name" : "Song of Rest (d6)",
+              "description" : "Allies who spend Hit Dice during a short rest while hearing you regain an extra d6 hit points.\nClass training. If already known, this feat is not granted a second time.",
+              "imagePath" : null,
+              "level" : 6,
+              "historical" : false,
+              "exclusiveWith" : [ ],
+              "reward" : {
+                "hitPoints" : 3,
+                "mana" : 0,
+                "abilityId" : null,
+                "abilityIncrease" : 0,
+                "armorClass" : 0,
+                "attackBonus" : 0,
+                "basicAttackDamage" : 0,
+                "rageDamage" : 0,
+                "speed" : 0,
+                "spellIds" : [ "mage-hand" ],
+                "spellAlternatives" : [ ],
+                "features" : [ {
+                  "level" : 2,
+                  "name" : "Song of Rest (d6)",
+                  "description" : "Allies who spend Hit Dice during a short rest while hearing you regain an extra d6 hit points.\nClass training. If already known, this feat is not granted a second time.",
+                  "subclass" : null,
+                  "usesPerRest" : 0,
+                  "shortRestRecharge" : false
+                } ]
+              }
+            } ]
+          },
+          "stats" : {
+            "custom" : { },
+            "strength" : 8,
+            "dexterity" : 15,
+            "constitution" : 15,
+            "intelligence" : 8,
+            "wisdom" : 8,
+            "charisma" : 15
+          },
+          "items" : [ {
+            "itemId" : "thunderkiss",
+            "condition" : {
+              "durability" : 100
+            },
+            "equipped" : true,
+            "quantity" : 1
+          }, {
+            "itemId" : "rapier",
+            "condition" : {
+              "durability" : 100
+            },
+            "equipped" : true,
+            "quantity" : 1
+          }, {
+            "itemId" : "leather-armor",
+            "condition" : {
+              "durability" : 100
+            },
+            "equipped" : true,
+            "quantity" : 1
+          }, {
+            "itemId" : "dagger",
+            "condition" : {
+              "durability" : 100
+            },
+            "equipped" : false,
+            "quantity" : 1
+          }, {
+            "itemId" : "component-pouch",
+            "condition" : {
+              "durability" : 100
+            },
+            "equipped" : false,
+            "quantity" : 1
+          }, {
+            "itemId" : "potion-of-healing",
+            "condition" : {
+              "durability" : 100
+            },
+            "equipped" : false,
+            "quantity" : 1
+          }, {
+            "itemId" : "waterskin",
+            "condition" : {
+              "durability" : 100
+            },
+            "equipped" : false,
+            "quantity" : 1
+          }, {
+            "itemId" : "coin",
+            "condition" : {
+              "durability" : 0
+            },
+            "equipped" : false,
+            "quantity" : 9
+          }, {
+            "itemId" : "item-35669c0a",
+            "condition" : {
+              "durability" : 100
+            },
+            "equipped" : false,
+            "quantity" : 1
+          }, {
+            "itemId" : "item-zauberflute",
+            "condition" : {
+              "durability" : 100
+            },
+            "equipped" : false,
+            "quantity" : 1
+          } ],
+          "spells" : [ {
+            "spellId" : "minor-illusion",
+            "rank" : 0,
+            "active" : true
+          }, {
+            "spellId" : "prestidigitation",
+            "rank" : 0,
+            "active" : true
+          }, {
+            "spellId" : "light",
+            "rank" : 0,
+            "active" : true
+          }, {
+            "spellId" : "charm-person",
+            "rank" : 1,
+            "active" : true
+          }, {
+            "spellId" : "healing-word",
+            "rank" : 1,
+            "active" : true
+          }, {
+            "spellId" : "thunderwave",
+            "rank" : 1,
+            "active" : true
+          }, {
+            "spellId" : "faerie-fire",
+            "rank" : 1,
+            "active" : true
+          }, {
+            "spellId" : "invisibility",
+            "rank" : 2,
+            "active" : true
+          }, {
+            "spellId" : "hold-person",
+            "rank" : 2,
+            "active" : true
+          }, {
+            "spellId" : "haste",
+            "rank" : 3,
+            "active" : true
+          }, {
+            "spellId" : "dispel-magic",
+            "rank" : 3,
+            "active" : false
+          }, {
+            "spellId" : "mage-hand",
+            "rank" : 0,
+            "active" : true
+          } ],
+          "personalFeatures" : [ {
+            "level" : 5,
+            "name" : "Encore",
+            "description" : "Nonmagical reaction immediately after another conscious ally within 60 ft spends Balthazar's Bardic Inspiration die and succeeds on the roll. The ally regains HP equal to Balthazar's proficiency bonus (3 at level 5). Once per short rest. The ally must hear him. Remove his Inspiration marker when resolving this; the GM confirms the successful roll and reaction. Cannot revive a downed ally. No spell slots, extra actions or Inspiration uses are refunded.",
+            "subclass" : "",
+            "usesPerRest" : 0,
+            "shortRestRecharge" : false
+          } ],
+          "passwordHash" : "06777036393a849e931d9b6b9019376fff572f6573469cd76574577cd84d17ce",
+          "passwordSalt" : "f80789435dd3c2bdbbc1932dd993d9d6",
+          "imagePath" : "images/players/player-balthazar.png",
+          "playerName" : "Lado",
+          "ownerUsername" : "",
+          "description" : "",
+          "maxHitPoints" : 48,
+          "currentHitPoints" : 38,
+          "maxMana" : 0,
+          "currentMana" : 0,
+          "activeEffects" : [ ],
+          "subclass" : "",
+          "backstory" : "ბალთაზარი ერთ დროს უბრალო ტავერნის მუსიკოსი იყო, სანამ შემთხვევით მისი ლუთნა ალქიმიკოსის ექსპერიმენტთან ერთად არ აფეთქდა. ადამიანების უმეტესობა ასეთ მოვლენას ტრაგედიად ჩათვლიდა. ბალთაზარმა კარიერად აქცია.\n\nმას შემდეგ ის ქალაქიდან ქალაქში მოგზაურობს, სადაც მისი წარმოდგენები თანაბრად ცნობილია როგორც საოცარი მუსიკით, ისე მცირე მასშტაბის კატასტროფებით. მისი ჯადოსნური ლუთნა, “Thunderkiss”, მელოდიებს აფეთქებად ენერგიად გარდაქმნის, ხოლო მისი ხიბლი იმდენად ძლიერია, რომ მტრები ხშირად ხვდებიან, რომ მოჯადოებულები არიან მხოლოდ მაშინ, როცა უკვე გვიანაა.\n\nხალხი მას სხვადასხვა სახელით იცნობს: ოქროსხმა, ფეიერვერკების მეფე, მუსიკალური უბედურება. თავად კი მხოლოდ ერთს ამბობს:\n\n“თუ კონცერტის შემდეგ არაფერი აფეთქდა, ესე იგი საკმარისად კარგად არ დამიკრავს.” \uD83C\uDFB5\uD83D\uDCA5",
+          "castingResource" : null,
+          "spellSlots" : [ {
+            "level" : 1,
+            "max" : 4,
+            "current" : 4
+          }, {
+            "level" : 2,
+            "max" : 3,
+            "current" : 2
+          }, {
+            "level" : 3,
+            "max" : 3,
+            "current" : 3
+          } ],
+          "knownBlueprints" : [ ],
+          "furnaceFuel" : 0,
+          "cooldowns" : {
+            "strength" : 0,
+            "dexterity" : 0,
+            "constitution" : 0,
+            "intelligence" : 0,
+            "wisdom" : 0,
+            "charisma" : 0
+          },
+          "skills" : {
+            "custom" : { },
+            "acrobatics" : 2,
+            "animalHandling" : -1,
+            "arcana" : -1,
+            "athletics" : -1,
+            "deception" : 3,
+            "history" : -1,
+            "insight" : -1,
+            "intimidation" : 1,
+            "investigation" : 1,
+            "medicine" : -1,
+            "nature" : -1,
+            "perception" : 2,
+            "performance" : 5,
+            "persuasion" : 5,
+            "religion" : -1,
+            "sleightOfHand" : 1,
+            "stealth" : 0,
+            "survival" : -1
+          },
+          "sheet" : {
+            "armorClass" : null,
+            "initiative" : null,
+            "speed" : null,
+            "proficiencyBonus" : null,
+            "passivePerception" : null,
+            "savingThrowProficiencies" : [ ],
+            "hitDice" : "",
+            "temporaryHitPoints" : 0,
+            "deathSaveSuccesses" : 0,
+            "deathSaveFailures" : 0,
+            "inspiration" : false,
+            "spellcastingAbility" : null,
+            "spellSaveDc" : null,
+            "spellAttackBonus" : null,
+            "copper" : 0,
+            "silver" : 0,
+            "electrum" : 0,
+            "gold" : 0,
+            "platinum" : 0,
+            "extraAttacks" : [ ],
+            "proficienciesAndLanguages" : "",
+            "extraFeatures" : "",
+            "notes" : ""
+          },
+          "featureUses" : {
+            "strength" : 0,
+            "dexterity" : 0,
+            "constitution" : 0,
+            "intelligence" : 0,
+            "wisdom" : 0,
+            "charisma" : 0
+          }
+        },
+        "position" : {
+          "x" : 13,
+          "y" : 9
+        },
+        "inventory" : [ ],
+        "combat" : {
+          "maxHitPoints" : 48,
+          "currentHitPoints" : 38,
+          "maxMana" : 0,
+          "currentMana" : 0,
+          "gold" : 0,
+          "initiative" : 19,
+          "deathSaveFailures" : 0,
+          "downed" : false,
+          "dead" : false,
+          "xpRewardId" : null,
+          "killXp" : 0,
+          "sharedXp" : 0,
+          "downedByPlayerId" : null,
+          "xpRewardResolved" : false,
+          "conditions" : [ ],
+          "notes" : null,
+          "inInitiative" : true,
+          "walkSpeed" : 30,
+          "climbSpeed" : 0,
+          "swimSpeed" : 0,
+          "speedSeeded" : true,
+          "movementUsed" : 6,
+          "deathSaveSuccesses" : 0,
+          "activeEffects" : [ ],
+          "cooldowns" : {
+            "strength" : 0,
+            "dexterity" : 0,
+            "constitution" : 0,
+            "intelligence" : 0,
+            "wisdom" : 0,
+            "charisma" : 0
+          },
+          "featureUses" : {
+            "strength" : 0,
+            "dexterity" : 0,
+            "constitution" : 0,
+            "intelligence" : 0,
+            "wisdom" : 0,
+            "charisma" : 0
+          },
+          "resistances" : [ ],
+          "enduranceFeature" : null,
+          "featureSpeedBonus" : 0,
+          "castingResource" : null,
+          "spellSlots" : [ {
+            "level" : 1,
+            "max" : 4,
+            "current" : 4
+          }, {
+            "level" : 2,
+            "max" : 3,
+            "current" : 2
+          }, {
+            "level" : 3,
+            "max" : 3,
+            "current" : 3
+          } ],
+          "actingThisRound" : true
+        },
+        "instanceId" : "1213a26d-a15a-4970-8fa7-015a77955ca1",
+        "symbol" : "P"
+      } ]
     }, {
       "passable" : true,
       "terrain" : "NORMAL",
