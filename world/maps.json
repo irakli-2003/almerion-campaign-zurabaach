@@ -66047,7 +66047,324 @@
       "passable" : true,
       "terrain" : "NORMAL",
       "effect" : null,
-      "occupants" : [ ]
+      "occupants" : [ {
+        "kind" : "player",
+        "character" : {
+          "id" : "darius",
+          "name" : "Darius",
+          "classId" : "barbarian",
+          "raceId" : "human",
+          "level" : 6,
+          "xp" : 290,
+          "upgrades" : {
+            "earned" : 5,
+            "unlocks" : [ {
+              "classId" : "barbarian",
+              "sourceRequestId" : null,
+              "nodeId" : "potency-1",
+              "branchName" : "Berserker",
+              "name" : "Danger Sense",
+              "description" : "Already included in this character. No rewards are applied again.\nDanger Sense\nAlready included in this character. No rewards are applied again.\nKnown abilities: iron fist",
+              "imagePath" : null,
+              "level" : 2,
+              "historical" : true,
+              "exclusiveWith" : [ ],
+              "reward" : {
+                "hitPoints" : 0,
+                "mana" : 0,
+                "abilityId" : null,
+                "abilityIncrease" : 0,
+                "armorClass" : 0,
+                "attackBonus" : 0,
+                "basicAttackDamage" : 0,
+                "rageDamage" : 0,
+                "speed" : 0,
+                "spellIds" : [ ],
+                "spellAlternatives" : [ ],
+                "features" : [ ]
+              }
+            }, {
+              "classId" : "barbarian",
+              "sourceRequestId" : null,
+              "nodeId" : "potency-2",
+              "branchName" : "Berserker",
+              "name" : "Primal Path",
+              "description" : "Already included in this character. No rewards are applied again.\nPrimal Path\nAlready included in this character. No rewards are applied again.\nKnown abilities: iron fist",
+              "imagePath" : null,
+              "level" : 3,
+              "historical" : true,
+              "exclusiveWith" : [ ],
+              "reward" : {
+                "hitPoints" : 0,
+                "mana" : 0,
+                "abilityId" : null,
+                "abilityIncrease" : 0,
+                "armorClass" : 0,
+                "attackBonus" : 0,
+                "basicAttackDamage" : 0,
+                "rageDamage" : 0,
+                "speed" : 0,
+                "spellIds" : [ ],
+                "spellAlternatives" : [ ],
+                "features" : [ ]
+              }
+            }, {
+              "classId" : "barbarian",
+              "sourceRequestId" : null,
+              "nodeId" : "resilience-1",
+              "branchName" : "Iron Fist",
+              "name" : "Reckless Attack",
+              "description" : "Already included in this character. No rewards are applied again.\nReckless Attack\nAlready included in this character. No rewards are applied again.\nKnown abilities: iron fist",
+              "imagePath" : null,
+              "level" : 4,
+              "historical" : true,
+              "exclusiveWith" : [ ],
+              "reward" : {
+                "hitPoints" : 0,
+                "mana" : 0,
+                "abilityId" : null,
+                "abilityIncrease" : 0,
+                "armorClass" : 0,
+                "attackBonus" : 0,
+                "basicAttackDamage" : 0,
+                "rageDamage" : 0,
+                "speed" : 0,
+                "spellIds" : [ ],
+                "spellAlternatives" : [ ],
+                "features" : [ ]
+              }
+            }, {
+              "classId" : "barbarian",
+              "sourceRequestId" : null,
+              "nodeId" : "resilience-2",
+              "branchName" : "Iron Fist",
+              "name" : "Extra Attack",
+              "description" : "Already included in this character. No rewards are applied again.\nExtra Attack\nAlready included in this character. No rewards are applied again.\nKnown abilities: iron fist",
+              "imagePath" : null,
+              "level" : 5,
+              "historical" : true,
+              "exclusiveWith" : [ ],
+              "reward" : {
+                "hitPoints" : 0,
+                "mana" : 0,
+                "abilityId" : null,
+                "abilityIncrease" : 0,
+                "armorClass" : 0,
+                "attackBonus" : 0,
+                "basicAttackDamage" : 0,
+                "rageDamage" : 0,
+                "speed" : 0,
+                "spellIds" : [ ],
+                "spellAlternatives" : [ ],
+                "features" : [ ]
+              }
+            }, {
+              "classId" : "barbarian",
+              "sourceRequestId" : null,
+              "nodeId" : "resilience-5",
+              "branchName" : "Iron Fist",
+              "name" : "Iron Fist: Last Stand",
+              "description" : "Once per long rest, use your reaction when you fail a save against being knocked prone to reroll it. You must keep the new result. The GM resolves this feat; the app tracks its rest use.",
+              "imagePath" : null,
+              "level" : 6,
+              "historical" : false,
+              "exclusiveWith" : [ ],
+              "reward" : {
+                "hitPoints" : 0,
+                "mana" : 0,
+                "abilityId" : null,
+                "abilityIncrease" : 0,
+                "armorClass" : 0,
+                "attackBonus" : 0,
+                "basicAttackDamage" : 0,
+                "rageDamage" : 0,
+                "speed" : 5,
+                "spellIds" : [ ],
+                "spellAlternatives" : [ ],
+                "features" : [ {
+                  "level" : 4,
+                  "name" : "Iron Fist: Last Stand",
+                  "description" : "Once per long rest, use your reaction when you fail a save against being knocked prone to reroll it. You must keep the new result. The GM resolves this feat; the app tracks its rest use.",
+                  "subclass" : null,
+                  "usesPerRest" : 1,
+                  "shortRestRecharge" : false
+                } ]
+              }
+            } ]
+          },
+          "stats" : {
+            "custom" : { },
+            "strength" : 15,
+            "dexterity" : 15,
+            "constitution" : 15,
+            "intelligence" : 8,
+            "wisdom" : 8,
+            "charisma" : 8
+          },
+          "items" : [ {
+            "itemId" : "backpack",
+            "condition" : {
+              "durability" : 0
+            },
+            "equipped" : false,
+            "quantity" : 1
+          }, {
+            "itemId" : "coin",
+            "condition" : {
+              "durability" : 0
+            },
+            "equipped" : false,
+            "quantity" : 7
+          }, {
+            "itemId" : "item-rune-bracelet",
+            "condition" : {
+              "durability" : 100
+            },
+            "equipped" : false,
+            "quantity" : 1
+          }, {
+            "itemId" : "waterskin",
+            "condition" : {
+              "durability" : 0
+            },
+            "equipped" : false,
+            "quantity" : 1
+          }, {
+            "itemId" : null,
+            "condition" : {
+              "durability" : 0
+            },
+            "equipped" : false,
+            "quantity" : 1
+          } ],
+          "spells" : [ {
+            "spellId" : "iron fist",
+            "rank" : 0,
+            "active" : true
+          } ],
+          "personalFeatures" : [ {
+            "level" : 5,
+            "name" : "Brawler's Throw",
+            "description" : "Pit Guardian training. Nonmagical; replaces one attack, never grants an extra attack. Choose a creature Darius already grapples within 5 ft, no more than one size larger. Contest Athletics against its Athletics or Acrobatics. On success, release it, move it up to 5 ft into a clear supported space, and knock it prone. On failure it stays grappled. No damage, collision damage or forced ledge drop. The GM rolls the contest, moves the token and marks prone.",
+            "subclass" : "",
+            "usesPerRest" : 0,
+            "shortRestRecharge" : false
+          }, {
+            "level" : 5,
+            "name" : "Pit Guardian",
+            "description" : "Nonmagical reaction before an attack roll against another conscious ally within 5 ft: that ally gains +2 AC until the start of their next turn. Darius must be conscious. Once per short rest. No extra attack or damage. The GM confirms ally status and reaction availability; the app applies the AC effect and tracks the use.",
+            "subclass" : "",
+            "usesPerRest" : 0,
+            "shortRestRecharge" : false
+          } ],
+          "passwordHash" : "2164f6f85dc696d3a1129f64bb74d8cd50271239086efece368e1e099f24ae12",
+          "passwordSalt" : "5f8720ae6cf06ab7b4174cdcbaa00da4",
+          "imagePath" : "images/players/darius.jpeg",
+          "playerName" : "nika",
+          "ownerUsername" : "",
+          "description" : "მაღალი, დაკუნთული ბარბაროსი მეომარი რომელიც არ ატარებს აბჯარს.\n\nRage (გაცოფება) არის ბარბარიანის მთავარი უნარი. ის იძლევა ძალას და გამძლეობას ბრძოლაში.\n\nროგორ ჩაირთვება\n\nჩართავ bonus action-ით, ანუ დარტყმასაც მოასწრებ იმავე სვლაში.\nგრძელდება 1 წუთი (10 რაუნდი).\nდარიუსს 5 დონეზე აქვს 3 გამოყენება, რომლებიც long rest-ზე ბრუნდება.\n\nრას იძლევა\n\nAdvantage Strength-ის შემოწმებებსა და Strength save-ებზე.\n+2 damage ყოველ ახლო ბრძოლის დარტყმაზე Strength-ით. მუშტის დარტყმაზეც მუშაობს.\nწინააღმდეგობა (resistance) bludgeoning, piercing და slashing damage-ის მიმართ. ეს ნიშნავს, რომ ამ ტიპის დაზიანებას ნახევარს იღებს.\n\nრა არ შეუძლია გაცოფებისას\n\nსპელების ჩამოგდება და კონცენტრაცია.\nმძიმე აბჯარში ვერ ჩაირთვება. დარიუსს აბჯარი არ აქვს, ამიტომ პრობლემა არ არის.\n\nროდის წყდება\n\n1 წუთის შემდეგ.\nთუ გონებას დაკარგავ.\nთუ შენი სვლის ბოლოს არავისთვის გიტევია და თავად არ დაგიზიანებიათ ბოლო სვლის შემდეგ. ამიტომ ბრძოლაში მაინც უნდა იყო აქტიური.\nშეგიძლია bonus action-ით თავადაც გამორთო.\n\nშეუიარაღებელი ხელით შეტევა მასზე ყოველთვის მოქმედებს როგორც 1d4\n\nშეუძლია მოქმედების გამოყენების გარეშე, ბონუს მოქმედებით გააკავოს მოწინააღმდეგე.",
+          "maxHitPoints" : 59,
+          "currentHitPoints" : 59,
+          "maxMana" : 0,
+          "currentMana" : 0,
+          "activeEffects" : [ ],
+          "subclass" : "",
+          "backstory" : "",
+          "castingResource" : null,
+          "spellSlots" : [ ],
+          "knownBlueprints" : [ ],
+          "furnaceFuel" : 0,
+          "cooldowns" : { },
+          "skills" : {
+            "custom" : { },
+            "acrobatics" : 2,
+            "animalHandling" : -1,
+            "arcana" : -1,
+            "athletics" : 5,
+            "deception" : -1,
+            "history" : -1,
+            "insight" : -1,
+            "intimidation" : 5,
+            "investigation" : -1,
+            "medicine" : -1,
+            "nature" : -1,
+            "perception" : -1,
+            "performance" : -1,
+            "persuasion" : 1,
+            "religion" : -1,
+            "sleightOfHand" : 0,
+            "stealth" : -2,
+            "survival" : 1
+          },
+          "sheet" : {
+            "armorClass" : null,
+            "initiative" : null,
+            "speed" : null,
+            "proficiencyBonus" : null,
+            "passivePerception" : null,
+            "savingThrowProficiencies" : [ ],
+            "hitDice" : "",
+            "temporaryHitPoints" : 0,
+            "deathSaveSuccesses" : 0,
+            "deathSaveFailures" : 0,
+            "inspiration" : false,
+            "spellcastingAbility" : null,
+            "spellSaveDc" : null,
+            "spellAttackBonus" : null,
+            "copper" : 0,
+            "silver" : 0,
+            "electrum" : 0,
+            "gold" : 0,
+            "platinum" : 0,
+            "extraAttacks" : [ ],
+            "proficienciesAndLanguages" : "",
+            "extraFeatures" : "",
+            "notes" : ""
+          },
+          "featureUses" : { }
+        },
+        "position" : {
+          "x" : 39,
+          "y" : 27
+        },
+        "inventory" : [ ],
+        "combat" : {
+          "maxHitPoints" : 59,
+          "currentHitPoints" : 59,
+          "maxMana" : 0,
+          "currentMana" : 0,
+          "gold" : 0,
+          "initiative" : 4,
+          "deathSaveFailures" : 0,
+          "downed" : false,
+          "dead" : false,
+          "xpRewardId" : null,
+          "killXp" : 0,
+          "sharedXp" : 0,
+          "downedByPlayerId" : null,
+          "xpRewardResolved" : false,
+          "conditions" : [ ],
+          "notes" : null,
+          "inInitiative" : true,
+          "walkSpeed" : 45,
+          "climbSpeed" : 0,
+          "swimSpeed" : 0,
+          "speedSeeded" : true,
+          "movementUsed" : 0,
+          "deathSaveSuccesses" : 0,
+          "activeEffects" : [ ],
+          "cooldowns" : { },
+          "featureUses" : { },
+          "resistances" : [ ],
+          "enduranceFeature" : null,
+          "featureSpeedBonus" : 15,
+          "castingResource" : null,
+          "spellSlots" : [ ],
+          "actingThisRound" : true
+        },
+        "instanceId" : "60327979-e674-4031-95e2-dd8d6781bdca",
+        "symbol" : "P"
+      } ]
     }, {
       "passable" : true,
       "terrain" : "NORMAL",
