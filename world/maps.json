@@ -65756,7 +65756,18 @@
       "effect" : null,
       "occupants" : [ ]
     } ] ],
-    "layers" : [ ],
+    "layers" : [ {
+      "id" : "layer_1795416453806",
+      "label" : "jungle-map-mansion.png",
+      "imagePath" : "images/maps/jungle-island/layer_1795416453806.png",
+      "fillColor" : null,
+      "x" : 0.0,
+      "y" : 0.0,
+      "width" : 50.0,
+      "height" : 30.0,
+      "opacity" : 1.0,
+      "zorder" : 0
+    } ],
     "drawings" : [ ],
     "groups" : [ ],
     "mapLinks" : [ ],
