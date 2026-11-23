@@ -1817,5 +1817,8 @@
   }, {
     "id" : "emotional",
     "file" : "world/damage-types.json"
+  }, {
+    "id" : "vila",
+    "file" : "world/maps.json"
   } ]
 }
