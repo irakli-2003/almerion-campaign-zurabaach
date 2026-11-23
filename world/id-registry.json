@@ -1706,5 +1706,8 @@
   }, {
     "id" : "what",
     "file" : "world/maps.json"
+  }, {
+    "id" : "jungle-island",
+    "file" : "world/maps.json"
   } ]
 }
