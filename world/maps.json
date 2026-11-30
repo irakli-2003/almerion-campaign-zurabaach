@@ -25872,6 +25872,11 @@
       "terrain" : "CLIMB",
       "effect" : null,
       "occupants" : [ {
+        "position" : {
+          "x" : 1,
+          "y" : 1
+        },
+        "inventory" : [ ],
         "kind" : "monster",
         "monster" : {
           "id" : "doll-mimic",
@@ -25978,11 +25983,6 @@
           "spellSlots" : [ ],
           "imagePath" : "images/monsters/doll-mimic.jpg"
         },
-        "position" : {
-          "x" : 1,
-          "y" : 1
-        },
-        "inventory" : [ ],
         "combat" : {
           "maxHitPoints" : 30,
           "currentHitPoints" : 0,
@@ -26080,6 +26080,11 @@
       "terrain" : "CLIMB",
       "effect" : null,
       "occupants" : [ {
+        "position" : {
+          "x" : 13,
+          "y" : 1
+        },
+        "inventory" : [ ],
         "kind" : "monster",
         "monster" : {
           "id" : "doll-mimic",
@@ -26198,11 +26203,6 @@
           "spellSlots" : [ ],
           "imagePath" : "images/monsters/doll-mimic.jpg"
         },
-        "position" : {
-          "x" : 13,
-          "y" : 1
-        },
-        "inventory" : [ ],
         "combat" : {
           "maxHitPoints" : 30,
           "currentHitPoints" : 30,
@@ -26340,6 +26340,11 @@
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ {
+        "position" : {
+          "x" : 5,
+          "y" : 2
+        },
+        "inventory" : [ ],
         "kind" : "monster",
         "monster" : {
           "id" : "mimic",
@@ -26468,11 +26473,6 @@
           "spellSlots" : [ ],
           "imagePath" : "images/monsters/dungeonland-toy-box.png"
         },
-        "position" : {
-          "x" : 5,
-          "y" : 2
-        },
-        "inventory" : [ ],
         "combat" : {
           "maxHitPoints" : 58,
           "currentHitPoints" : 0,
@@ -26545,6 +26545,11 @@
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ {
+        "position" : {
+          "x" : 12,
+          "y" : 2
+        },
+        "inventory" : [ ],
         "kind" : "monster",
         "monster" : {
           "id" : "mimic",
@@ -26673,11 +26678,6 @@
           "spellSlots" : [ ],
           "imagePath" : "images/monsters/dungeonland-rocking-horse.png"
         },
-        "position" : {
-          "x" : 12,
-          "y" : 2
-        },
-        "inventory" : [ ],
         "combat" : {
           "maxHitPoints" : 58,
           "currentHitPoints" : 58,
@@ -26994,7 +26994,443 @@
       "passable" : true,
       "terrain" : "NORMAL",
       "effect" : null,
-      "occupants" : [ ]
+      "occupants" : [ {
+        "position" : {
+          "x" : 12,
+          "y" : 4
+        },
+        "inventory" : [ ],
+        "kind" : "player",
+        "character" : {
+          "id" : "player-durin-ironstitch",
+          "name" : "Durin the Ironstitch",
+          "classId" : "sorcerer",
+          "raceId" : "dwarf",
+          "level" : 6,
+          "xp" : 0,
+          "upgrades" : {
+            "earned" : 5,
+            "unlocks" : [ {
+              "classId" : "sorcerer",
+              "sourceRequestId" : null,
+              "nodeId" : "potency-1",
+              "branchName" : "Spellshaper",
+              "name" : "Font of Magic",
+              "description" : "Gain sorcery points that can be converted to and from spell slots.\nClass training. If already known, this feat is not granted a second time.",
+              "imagePath" : null,
+              "level" : 6,
+              "historical" : true,
+              "exclusiveWith" : [ ],
+              "reward" : {
+                "hitPoints" : 0,
+                "mana" : 0,
+                "abilityId" : null,
+                "abilityIncrease" : 0,
+                "armorClass" : 0,
+                "attackBonus" : 0,
+                "basicAttackDamage" : 0,
+                "rageDamage" : 0,
+                "speed" : 0,
+                "spellIds" : [ ],
+                "spellAlternatives" : [ ],
+                "features" : [ ]
+              }
+            }, {
+              "classId" : "sorcerer",
+              "sourceRequestId" : null,
+              "nodeId" : "resilience-1",
+              "branchName" : "Arcane Resilience",
+              "name" : "Metamagic",
+              "description" : "Learn two ways to bend your spells, such as twinning, quickening or extending them.\nClass training. If already known, this feat is not granted a second time.",
+              "imagePath" : null,
+              "level" : 6,
+              "historical" : true,
+              "exclusiveWith" : [ ],
+              "reward" : {
+                "hitPoints" : 0,
+                "mana" : 0,
+                "abilityId" : null,
+                "abilityIncrease" : 0,
+                "armorClass" : 0,
+                "attackBonus" : 0,
+                "basicAttackDamage" : 0,
+                "rageDamage" : 0,
+                "speed" : 0,
+                "spellIds" : [ ],
+                "spellAlternatives" : [ ],
+                "features" : [ ]
+              }
+            }, {
+              "classId" : "sorcerer",
+              "sourceRequestId" : null,
+              "nodeId" : "@historical-level-4",
+              "branchName" : "Existing training",
+              "name" : "Ability Score Improvement",
+              "description" : "Already included in this character. No rewards are applied again.\nKnown abilities: biohacker-absent-self, biohacker-auto-brewery, biohacker-backdraft, biohacker-borrowed-weight, biohacker-brace-reflex, biohacker-broken-pattern, biohacker-cataract, biohacker-cold-snap, biohacker-diarrhea, biohacker-emergency-rhythm, biohacker-faceless-formation, biohacker-knit-wound, biohacker-lost-waypoint, biohacker-meditate, biohacker-missed-beat, biohacker-mutinous-hand, biohacker-pulse-read, biohacker-reflex-roulette, biohacker-rescue-reflex, biohacker-rogue-bloom, biohacker-rolling-stone, biohacker-split-allegiance, biohacker-steady-signal, biohacker-sudden-snap, biohacker-sugar-crash, biohacker-surge-step, biohacker-switched-sides, biohacker-white-flash, biohacker-wrong-scale",
+              "imagePath" : null,
+              "level" : 4,
+              "historical" : true,
+              "exclusiveWith" : [ ],
+              "reward" : {
+                "hitPoints" : 0,
+                "mana" : 0,
+                "abilityId" : null,
+                "abilityIncrease" : 0,
+                "armorClass" : 0,
+                "attackBonus" : 0,
+                "basicAttackDamage" : 0,
+                "rageDamage" : 0,
+                "speed" : 0,
+                "spellIds" : [ ],
+                "spellAlternatives" : [ ],
+                "features" : [ ]
+              }
+            }, {
+              "classId" : "sorcerer",
+              "sourceRequestId" : null,
+              "nodeId" : "@historical-level-5",
+              "branchName" : "Existing training",
+              "name" : "Existing level 5 training",
+              "description" : "Already included in this character. No rewards are applied again.\nSorcerous Origin, Spellcasting, Font of Magic, Metamagic, Ability Score Improvement, ბიოჰაკერი {Biohacker} — მანის აღდგენა, ექიმის ფიცი {Doctor’s Oath}\nKnown abilities: biohacker-absent-self, biohacker-auto-brewery, biohacker-backdraft, biohacker-borrowed-weight, biohacker-brace-reflex, biohacker-broken-pattern, biohacker-cataract, biohacker-cold-snap, biohacker-diarrhea, biohacker-emergency-rhythm, biohacker-faceless-formation, biohacker-knit-wound, biohacker-lost-waypoint, biohacker-meditate, biohacker-missed-beat, biohacker-mutinous-hand, biohacker-pulse-read, biohacker-reflex-roulette, biohacker-rescue-reflex, biohacker-rogue-bloom, biohacker-rolling-stone, biohacker-split-allegiance, biohacker-steady-signal, biohacker-sudden-snap, biohacker-sugar-crash, biohacker-surge-step, biohacker-switched-sides, biohacker-white-flash, biohacker-wrong-scale",
+              "imagePath" : null,
+              "level" : 5,
+              "historical" : true,
+              "exclusiveWith" : [ ],
+              "reward" : {
+                "hitPoints" : 0,
+                "mana" : 0,
+                "abilityId" : null,
+                "abilityIncrease" : 0,
+                "armorClass" : 0,
+                "attackBonus" : 0,
+                "basicAttackDamage" : 0,
+                "rageDamage" : 0,
+                "speed" : 0,
+                "spellIds" : [ ],
+                "spellAlternatives" : [ ],
+                "features" : [ ]
+              }
+            }, {
+              "classId" : "sorcerer",
+              "sourceRequestId" : null,
+              "nodeId" : "@historical-level-6",
+              "branchName" : "Existing training",
+              "name" : "ბიოჰაკერი {Biohacker} — მანის აღდგენა, ექიმის ფიცი {Doctor’s Oath}",
+              "description" : "Already included in this character. No rewards are applied again.\nKnown abilities: biohacker-absent-self, biohacker-auto-brewery, biohacker-backdraft, biohacker-borrowed-weight, biohacker-brace-reflex, biohacker-broken-pattern, biohacker-cataract, biohacker-cold-snap, biohacker-diarrhea, biohacker-emergency-rhythm, biohacker-faceless-formation, biohacker-knit-wound, biohacker-lost-waypoint, biohacker-meditate, biohacker-missed-beat, biohacker-mutinous-hand, biohacker-pulse-read, biohacker-reflex-roulette, biohacker-rescue-reflex, biohacker-rogue-bloom, biohacker-rolling-stone, biohacker-split-allegiance, biohacker-steady-signal, biohacker-sudden-snap, biohacker-sugar-crash, biohacker-surge-step, biohacker-switched-sides, biohacker-white-flash, biohacker-wrong-scale",
+              "imagePath" : null,
+              "level" : 6,
+              "historical" : true,
+              "exclusiveWith" : [ ],
+              "reward" : {
+                "hitPoints" : 0,
+                "mana" : 0,
+                "abilityId" : null,
+                "abilityIncrease" : 0,
+                "armorClass" : 0,
+                "attackBonus" : 0,
+                "basicAttackDamage" : 0,
+                "rageDamage" : 0,
+                "speed" : 0,
+                "spellIds" : [ ],
+                "spellAlternatives" : [ ],
+                "features" : [ ]
+              }
+            } ]
+          },
+          "stats" : {
+            "custom" : { },
+            "strength" : 8,
+            "dexterity" : 15,
+            "constitution" : 15,
+            "intelligence" : 8,
+            "wisdom" : 8,
+            "charisma" : 15
+          },
+          "items" : [ {
+            "itemId" : "healers-kit",
+            "condition" : {
+              "durability" : 100
+            },
+            "equipped" : false,
+            "quantity" : 1
+          }, {
+            "itemId" : "simple-clothes",
+            "condition" : {
+              "durability" : 100
+            },
+            "equipped" : true,
+            "quantity" : 1
+          }, {
+            "itemId" : "durin-mira-button",
+            "condition" : {
+              "durability" : 100
+            },
+            "equipped" : false,
+            "quantity" : 1
+          }, {
+            "itemId" : "durin-tool-belt",
+            "condition" : {
+              "durability" : 100
+            },
+            "equipped" : true,
+            "quantity" : 1
+          }, {
+            "itemId" : "durin-field-pack",
+            "condition" : {
+              "durability" : 100
+            },
+            "equipped" : false,
+            "quantity" : 1
+          }, {
+            "itemId" : "durin-oathstaff",
+            "condition" : {
+              "durability" : 100
+            },
+            "equipped" : true,
+            "quantity" : 1
+          }, {
+            "itemId" : "durin-darts",
+            "condition" : {
+              "durability" : 100
+            },
+            "equipped" : false,
+            "quantity" : 20
+          } ],
+          "spells" : [ {
+            "spellId" : "biohacker-wrong-scale",
+            "rank" : 2,
+            "active" : true
+          }, {
+            "spellId" : "biohacker-surge-step",
+            "rank" : 1,
+            "active" : true
+          }, {
+            "spellId" : "biohacker-emergency-rhythm",
+            "rank" : 3,
+            "active" : true
+          }, {
+            "spellId" : "biohacker-missed-beat",
+            "rank" : 4,
+            "active" : true
+          }, {
+            "spellId" : "biohacker-backdraft",
+            "rank" : 1,
+            "active" : true
+          }, {
+            "spellId" : "biohacker-lost-waypoint",
+            "rank" : 2,
+            "active" : true
+          }, {
+            "spellId" : "biohacker-diarrhea",
+            "rank" : 1,
+            "active" : true
+          }, {
+            "spellId" : "biohacker-brace-reflex",
+            "rank" : 2,
+            "active" : true
+          }, {
+            "spellId" : "biohacker-rolling-stone",
+            "rank" : 2,
+            "active" : true
+          }, {
+            "spellId" : "biohacker-cataract",
+            "rank" : 2,
+            "active" : true
+          }, {
+            "spellId" : "biohacker-rogue-bloom",
+            "rank" : 3,
+            "active" : true
+          }, {
+            "spellId" : "biohacker-absent-self",
+            "rank" : 2,
+            "active" : true
+          }, {
+            "spellId" : "biohacker-sudden-snap",
+            "rank" : 2,
+            "active" : true
+          }, {
+            "spellId" : "biohacker-rescue-reflex",
+            "rank" : 2,
+            "active" : true
+          }, {
+            "spellId" : "biohacker-meditate",
+            "rank" : 0,
+            "active" : true
+          }, {
+            "spellId" : "biohacker-auto-brewery",
+            "rank" : 3,
+            "active" : true
+          }, {
+            "spellId" : "biohacker-broken-pattern",
+            "rank" : 2,
+            "active" : true
+          }, {
+            "spellId" : "biohacker-borrowed-weight",
+            "rank" : 3,
+            "active" : true
+          }, {
+            "spellId" : "biohacker-split-allegiance",
+            "rank" : 3,
+            "active" : true
+          }, {
+            "spellId" : "biohacker-faceless-formation",
+            "rank" : 1,
+            "active" : true
+          }, {
+            "spellId" : "biohacker-pulse-read",
+            "rank" : 1,
+            "active" : true
+          }, {
+            "spellId" : "biohacker-steady-signal",
+            "rank" : 2,
+            "active" : true
+          }, {
+            "spellId" : "biohacker-switched-sides",
+            "rank" : 3,
+            "active" : true
+          }, {
+            "spellId" : "biohacker-reflex-roulette",
+            "rank" : 2,
+            "active" : true
+          }, {
+            "spellId" : "biohacker-mutinous-hand",
+            "rank" : 3,
+            "active" : true
+          }, {
+            "spellId" : "biohacker-white-flash",
+            "rank" : 1,
+            "active" : true
+          }, {
+            "spellId" : "biohacker-knit-wound",
+            "rank" : 2,
+            "active" : true
+          }, {
+            "spellId" : "biohacker-sugar-crash",
+            "rank" : 2,
+            "active" : true
+          }, {
+            "spellId" : "biohacker-cold-snap",
+            "rank" : 3,
+            "active" : true
+          } ],
+          "personalFeatures" : [ {
+            "level" : 6,
+            "name" : "ბიოჰაკერი {Biohacker} — მანის აღდგენა",
+            "description" : "ბრძოლაში საკუთარი სვლის დასაწყისში ხელით აღიდგინე 1 მანა, მიმდინარე მაქსიმუმის გადაჭარბების გარეშე. ხანგრძლივი დასვენების შემდეგ მანა სრულად აღდგება.",
+            "subclass" : "",
+            "usesPerRest" : 0,
+            "shortRestRecharge" : false
+          }, {
+            "level" : 6,
+            "name" : "ექიმის ფიცი {Doctor’s Oath}",
+            "description" : "„სიცოცხლეს განზრახ არ წავართმევ. ვინც იარაღს დაყრის, ჩემი პაციენტია — თუნდაც წამით ადრე მტერი ყოფილიყო.“",
+            "subclass" : "",
+            "usesPerRest" : 0,
+            "shortRestRecharge" : false
+          } ],
+          "passwordHash" : null,
+          "passwordSalt" : null,
+          "imagePath" : "images/players/player-durin-ironstitch.jpeg",
+          "playerName" : "",
+          "ownerUsername" : "",
+          "description" : "დურინი დაბალი, ფართომხრებიანი ჯუჯაა. გრძელი, მოწითალო-წაბლისფერი თმა ზურგზე ერთ ნაწნავად ჩამოუშვია, იმავე ფერის გრძელი წვერი კი ორ ნაწნავად აქვს შეკრული. სახის მარცხენა მხარეს საშინელი ძველი ჭრილობის ნაწიბური მოუჩანს. ნაწიბურის დიდ ნაწილს რკინის იმპლანტი {Iron Implant} ფარავს: რკინა ლოყასა და ყბაშია შეზრდილი და უკვე სხეულის ნაწილია, არა ნიღაბი. პირველი, რასაც დაჭრილები მასში ამჩნევენ, ხშირად მაინც მისი კეთილი ღიმილია. აცვია სადა თეთრი პერანგი და მძიმე ტყავის ქამარი, რომელზეც მისი სამუშაო იარაღები კიდია.\n\nჯიუტია და კარგი სასმელი უყვარს. კამათში ბოლო სიტყვას იშვიათად თმობს, მაგრამ დაჭრილთან მოთმინება არ ელევა. მშვიდ საღამოს კარგ ალს {Ale} სიამოვნებით სვამს და სანამ სხვას სადღეგრძელოს ეტყვის, მოსმენას ამჯობინებს.",
+          "maxHitPoints" : 38,
+          "currentHitPoints" : 38,
+          "maxMana" : 10,
+          "currentMana" : 10,
+          "activeEffects" : [ ],
+          "subclass" : "Biohacker",
+          "backstory" : "ყოფილი საველე მკურნალი {Field Medic}. ბრძოლის ველზე მშვიდია, სუფრასთან კი ხუმარა. ერთხელ დაჭრილი მტრის ოფიცერი გადაარჩინა. რამდენიმე კვირის შემდეგ იმ ოფიცრის ბრძანებით სამედიცინო ქარავანს თავს დაესხნენ. ქარავანს მისი შეგირდი, მირა, მიჰყვებოდა. მისი ცხედარი არ უპოვიათ.\n\nმირას სპილენძის ღილი {Mira’s Copper Button}. თავდასხმის შემდეგ დურინმა სამედიცინო ქარავნის ნამსხვრევებში შეგირდის სამოსიდან მოწყვეტილი ღილი იპოვა. ზედ სამი მრუდე ხაზი აქვს ამოკაწრული — მირა ასე ნიშნავდა საკუთარ ნივთებს, რომ კარავში სხვისაში არ არეოდა. დურინმა ღილი თეთრი პერანგის შიგნიდან მიაკერა. მირას ცხედარი ვერ იპოვეს; ღილი მხოლოდ იმას ადასტურებს, რომ ის იქ იყო.\n\nქარავნის ძველ სიაში მირას სახელთან თავდასხმის შემდეგ ვიღაცას დაუწერია: „გადაყვანილია“.\n\nდურინი ადამიანის პულსს უკეთ კითხულობს, ვიდრე მის განზრახვას. ზოგჯერ ნერვიულობას ტყუილად აღიქვამს.",
+          "castingResource" : "MANA",
+          "spellSlots" : [ ],
+          "knownBlueprints" : [ ],
+          "furnaceFuel" : 0,
+          "cooldowns" : { },
+          "skills" : {
+            "custom" : { },
+            "acrobatics" : -1,
+            "animalHandling" : 1,
+            "arcana" : 3,
+            "athletics" : 2,
+            "deception" : 0,
+            "history" : 0,
+            "insight" : 1,
+            "intimidation" : 2,
+            "investigation" : 0,
+            "medicine" : 5,
+            "nature" : 1,
+            "perception" : 1,
+            "performance" : -1,
+            "persuasion" : 0,
+            "religion" : -1,
+            "sleightOfHand" : 3,
+            "stealth" : 1,
+            "survival" : 1
+          },
+          "sheet" : {
+            "armorClass" : 12,
+            "initiative" : null,
+            "speed" : 30,
+            "proficiencyBonus" : 3,
+            "passivePerception" : null,
+            "savingThrowProficiencies" : [ "con", "cha" ],
+            "hitDice" : "",
+            "temporaryHitPoints" : 0,
+            "deathSaveSuccesses" : 0,
+            "deathSaveFailures" : 0,
+            "inspiration" : false,
+            "spellcastingAbility" : "cha",
+            "spellSaveDc" : 13,
+            "spellAttackBonus" : 5,
+            "copper" : 0,
+            "silver" : 0,
+            "electrum" : 0,
+            "gold" : 0,
+            "platinum" : 0,
+            "extraAttacks" : [ ],
+            "proficienciesAndLanguages" : "",
+            "extraFeatures" : "",
+            "notes" : "დურინ რკინისნაკერი {Durin the Ironstitch}\n\n„სიცოცხლეს განზრახ არ წავართმევ. ვინც იარაღს დაყრის, ჩემი პაციენტია — თუნდაც წამით ადრე მტერი ყოფილიყო.“\n\nბრძოლაში საკუთარი სვლის დასაწყისში ხელით აღიდგინე 1 მანა, მიმდინარე მაქსიმუმის გადაჭარბების გარეშე. ხანგრძლივი დასვენების შემდეგ მანა სრულად აღდგება."
+          },
+          "featureUses" : { }
+        },
+        "combat" : {
+          "maxHitPoints" : 38,
+          "currentHitPoints" : 38,
+          "maxMana" : 10,
+          "currentMana" : 10,
+          "gold" : 0,
+          "initiative" : 19,
+          "deathSaveFailures" : 0,
+          "downed" : false,
+          "dead" : false,
+          "xpRewardId" : null,
+          "killXp" : 0,
+          "sharedXp" : 0,
+          "downedByPlayerId" : null,
+          "xpRewardResolved" : false,
+          "conditions" : [ ],
+          "notes" : null,
+          "inInitiative" : true,
+          "walkSpeed" : 30,
+          "climbSpeed" : 0,
+          "swimSpeed" : 0,
+          "speedSeeded" : true,
+          "movementUsed" : 2,
+          "deathSaveSuccesses" : 0,
+          "activeEffects" : [ ],
+          "cooldowns" : { },
+          "featureUses" : { },
+          "resistances" : [ "poison" ],
+          "enduranceFeature" : null,
+          "featureSpeedBonus" : 0,
+          "castingResource" : "MANA",
+          "spellSlots" : [ ],
+          "actingThisRound" : true
+        },
+        "instanceId" : "5feee058-5170-4009-9a52-cbe01b32313f",
+        "symbol" : "P"
+      } ]
     }, {
       "passable" : true,
       "terrain" : "NORMAL",
@@ -27125,6 +27561,11 @@
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ {
+        "position" : {
+          "x" : 10,
+          "y" : 5
+        },
+        "inventory" : [ ],
         "kind" : "npc",
         "npc" : {
           "id" : "garden gnome",
@@ -27149,11 +27590,6 @@
           "spellSlots" : [ ],
           "imagePath" : "images/npcs/new_1788421566015.jpg"
         },
-        "position" : {
-          "x" : 10,
-          "y" : 5
-        },
-        "inventory" : [ ],
         "combat" : {
           "maxHitPoints" : 100,
           "currentHitPoints" : 100,
@@ -27316,6 +27752,11 @@
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ {
+        "position" : {
+          "x" : 7,
+          "y" : 6
+        },
+        "inventory" : [ ],
         "kind" : "npc",
         "npc" : {
           "id" : "garden gnome",
@@ -27340,11 +27781,6 @@
           "spellSlots" : [ ],
           "imagePath" : "images/npcs/new_1788421566015.jpg"
         },
-        "position" : {
-          "x" : 7,
-          "y" : 6
-        },
-        "inventory" : [ ],
         "combat" : {
           "maxHitPoints" : 100,
           "currentHitPoints" : 100,
@@ -27412,6 +27848,11 @@
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ {
+        "position" : {
+          "x" : 13,
+          "y" : 6
+        },
+        "inventory" : [ ],
         "kind" : "monster",
         "monster" : {
           "id" : "mimic",
@@ -27530,11 +27971,6 @@
           "spellSlots" : [ ],
           "imagePath" : "images/monsters/mimic.png"
         },
-        "position" : {
-          "x" : 13,
-          "y" : 6
-        },
-        "inventory" : [ ],
         "combat" : {
           "maxHitPoints" : 58,
           "currentHitPoints" : 58,
@@ -27692,6 +28128,11 @@
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ {
+        "position" : {
+          "x" : 9,
+          "y" : 7
+        },
+        "inventory" : [ ],
         "kind" : "player",
         "character" : {
           "id" : "player-cucaratcha",
@@ -28025,11 +28466,6 @@
           },
           "featureUses" : { }
         },
-        "position" : {
-          "x" : 9,
-          "y" : 7
-        },
-        "inventory" : [ ],
         "combat" : {
           "maxHitPoints" : 45,
           "currentHitPoints" : 3,
@@ -28087,6 +28523,11 @@
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ {
+        "position" : {
+          "x" : 13,
+          "y" : 7
+        },
+        "inventory" : [ ],
         "kind" : "player",
         "character" : {
           "id" : "player-tasha",
@@ -28471,11 +28912,6 @@
           },
           "featureUses" : { }
         },
-        "position" : {
-          "x" : 13,
-          "y" : 7
-        },
-        "inventory" : [ ],
         "combat" : {
           "maxHitPoints" : 45,
           "currentHitPoints" : 1,
@@ -28560,6 +28996,11 @@
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ {
+        "position" : {
+          "x" : 20,
+          "y" : 7
+        },
+        "inventory" : [ ],
         "kind" : "monster",
         "monster" : {
           "id" : "mimic",
@@ -28688,11 +29129,6 @@
           "spellSlots" : [ ],
           "imagePath" : "images/monsters/dungeonland-armchair.png"
         },
-        "position" : {
-          "x" : 20,
-          "y" : 7
-        },
-        "inventory" : [ ],
         "combat" : {
           "maxHitPoints" : 58,
           "currentHitPoints" : 58,
@@ -28810,6 +29246,11 @@
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ {
+        "position" : {
+          "x" : 8,
+          "y" : 8
+        },
+        "inventory" : [ ],
         "kind" : "player",
         "character" : {
           "id" : "player-galevani",
@@ -29194,11 +29635,6 @@
           },
           "featureUses" : { }
         },
-        "position" : {
-          "x" : 8,
-          "y" : 8
-        },
-        "inventory" : [ ],
         "combat" : {
           "maxHitPoints" : 52,
           "currentHitPoints" : 12,
@@ -29241,6 +29677,11 @@
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ {
+        "position" : {
+          "x" : 9,
+          "y" : 8
+        },
+        "inventory" : [ ],
         "kind" : "player",
         "character" : {
           "id" : "player-ratboy",
@@ -29663,11 +30104,6 @@
           },
           "featureUses" : { }
         },
-        "position" : {
-          "x" : 9,
-          "y" : 8
-        },
-        "inventory" : [ ],
         "combat" : {
           "maxHitPoints" : 27,
           "currentHitPoints" : 2,
@@ -29714,6 +30150,11 @@
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ {
+        "position" : {
+          "x" : 10,
+          "y" : 8
+        },
+        "inventory" : [ ],
         "kind" : "npc",
         "npc" : {
           "id" : "grandfather-t",
@@ -29738,11 +30179,6 @@
           "spellSlots" : [ ],
           "imagePath" : "images/npcs/dungeonland-grandfather.png"
         },
-        "position" : {
-          "x" : 10,
-          "y" : 8
-        },
-        "inventory" : [ ],
         "combat" : {
           "maxHitPoints" : 1,
           "currentHitPoints" : 1,
@@ -29900,6 +30336,11 @@
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ {
+        "position" : {
+          "x" : 6,
+          "y" : 9
+        },
+        "inventory" : [ ],
         "kind" : "npc",
         "npc" : {
           "id" : "garden gnome",
@@ -29924,11 +30365,6 @@
           "spellSlots" : [ ],
           "imagePath" : "images/npcs/new_1788421566015.jpg"
         },
-        "position" : {
-          "x" : 6,
-          "y" : 9
-        },
-        "inventory" : [ ],
         "combat" : {
           "maxHitPoints" : 100,
           "currentHitPoints" : 100,
@@ -29976,6 +30412,11 @@
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ {
+        "position" : {
+          "x" : 8,
+          "y" : 9
+        },
+        "inventory" : [ ],
         "kind" : "player",
         "character" : {
           "id" : "player-sinne",
@@ -30305,11 +30746,6 @@
           },
           "featureUses" : { }
         },
-        "position" : {
-          "x" : 8,
-          "y" : 9
-        },
-        "inventory" : [ ],
         "combat" : {
           "maxHitPoints" : 50,
           "currentHitPoints" : 10,
@@ -30356,6 +30792,11 @@
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ {
+        "position" : {
+          "x" : 9,
+          "y" : 9
+        },
+        "inventory" : [ ],
         "kind" : "monster",
         "monster" : {
           "id" : "alice-twisted",
@@ -30459,11 +30900,6 @@
           "spellSlots" : [ ],
           "imagePath" : "images/monsters/alice-twisted.jpg"
         },
-        "position" : {
-          "x" : 9,
-          "y" : 9
-        },
-        "inventory" : [ ],
         "combat" : {
           "maxHitPoints" : 999,
           "currentHitPoints" : 999,
@@ -30506,6 +30942,11 @@
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ {
+        "position" : {
+          "x" : 10,
+          "y" : 9
+        },
+        "inventory" : [ ],
         "kind" : "npc",
         "npc" : {
           "id" : "garden gnome",
@@ -30530,11 +30971,6 @@
           "spellSlots" : [ ],
           "imagePath" : "images/npcs/new_1788421566015.jpg"
         },
-        "position" : {
-          "x" : 10,
-          "y" : 9
-        },
-        "inventory" : [ ],
         "combat" : {
           "maxHitPoints" : 100,
           "currentHitPoints" : 100,
@@ -30577,6 +31013,11 @@
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ {
+        "position" : {
+          "x" : 11,
+          "y" : 9
+        },
+        "inventory" : [ ],
         "kind" : "player",
         "character" : {
           "id" : "player-da",
@@ -30915,11 +31356,6 @@
             "charisma" : 0
           }
         },
-        "position" : {
-          "x" : 11,
-          "y" : 9
-        },
-        "inventory" : [ ],
         "combat" : {
           "maxHitPoints" : 37,
           "currentHitPoints" : 7,
@@ -30981,6 +31417,11 @@
       "terrain" : "DIFFICULT",
       "effect" : null,
       "occupants" : [ {
+        "position" : {
+          "x" : 14,
+          "y" : 9
+        },
+        "inventory" : [ ],
         "kind" : "npc",
         "npc" : {
           "id" : "garden gnome",
@@ -31005,11 +31446,6 @@
           "spellSlots" : [ ],
           "imagePath" : "images/npcs/new_1788421566015.jpg"
         },
-        "position" : {
-          "x" : 14,
-          "y" : 9
-        },
-        "inventory" : [ ],
         "combat" : {
           "maxHitPoints" : 100,
           "currentHitPoints" : 100,
@@ -31162,6 +31598,11 @@
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ {
+        "position" : {
+          "x" : 9,
+          "y" : 10
+        },
+        "inventory" : [ ],
         "kind" : "player",
         "character" : {
           "id" : "darius",
@@ -31437,11 +31878,6 @@
           },
           "featureUses" : { }
         },
-        "position" : {
-          "x" : 9,
-          "y" : 10
-        },
-        "inventory" : [ ],
         "combat" : {
           "maxHitPoints" : 59,
           "currentHitPoints" : 4,
@@ -31484,6 +31920,11 @@
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ {
+        "position" : {
+          "x" : 10,
+          "y" : 10
+        },
+        "inventory" : [ ],
         "kind" : "player",
         "character" : {
           "id" : "player-toren",
@@ -31985,11 +32426,6 @@
             "bolt-repeater" : 1
           }
         },
-        "position" : {
-          "x" : 10,
-          "y" : 10
-        },
-        "inventory" : [ ],
         "combat" : {
           "maxHitPoints" : 45,
           "currentHitPoints" : 5,
@@ -32162,6 +32598,11 @@
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ {
+        "position" : {
+          "x" : 7,
+          "y" : 11
+        },
+        "inventory" : [ ],
         "kind" : "npc",
         "npc" : {
           "id" : "garden gnome",
@@ -32186,11 +32627,6 @@
           "spellSlots" : [ ],
           "imagePath" : "images/npcs/new_1788421566015.jpg"
         },
-        "position" : {
-          "x" : 7,
-          "y" : 11
-        },
-        "inventory" : [ ],
         "combat" : {
           "maxHitPoints" : 100,
           "currentHitPoints" : 100,
@@ -32258,6 +32694,11 @@
       "terrain" : "DIFFICULT",
       "effect" : null,
       "occupants" : [ {
+        "position" : {
+          "x" : 13,
+          "y" : 11
+        },
+        "inventory" : [ ],
         "kind" : "npc",
         "npc" : {
           "id" : "garden gnome",
@@ -32282,11 +32723,6 @@
           "spellSlots" : [ ],
           "imagePath" : "images/npcs/new_1788421566015.jpg"
         },
-        "position" : {
-          "x" : 13,
-          "y" : 11
-        },
-        "inventory" : [ ],
         "combat" : {
           "maxHitPoints" : 100,
           "currentHitPoints" : 100,
@@ -32354,6 +32790,11 @@
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ {
+        "position" : {
+          "x" : 19,
+          "y" : 11
+        },
+        "inventory" : [ ],
         "kind" : "monster",
         "monster" : {
           "id" : "mimic",
@@ -32482,11 +32923,6 @@
           "spellSlots" : [ ],
           "imagePath" : "images/monsters/dungeonland-nursery-chair.png"
         },
-        "position" : {
-          "x" : 19,
-          "y" : 11
-        },
-        "inventory" : [ ],
         "combat" : {
           "maxHitPoints" : 58,
           "currentHitPoints" : 58,
@@ -32604,6 +33040,11 @@
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ {
+        "position" : {
+          "x" : 7,
+          "y" : 12
+        },
+        "inventory" : [ ],
         "kind" : "monster",
         "monster" : {
           "id" : "mimic",
@@ -32732,11 +33173,6 @@
           "spellSlots" : [ ],
           "imagePath" : "images/monsters/dungeonland-nursery-chair.png"
         },
-        "position" : {
-          "x" : 7,
-          "y" : 12
-        },
-        "inventory" : [ ],
         "combat" : {
           "maxHitPoints" : 58,
           "currentHitPoints" : 0,
@@ -32789,6 +33225,11 @@
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ {
+        "position" : {
+          "x" : 10,
+          "y" : 12
+        },
+        "inventory" : [ ],
         "kind" : "npc",
         "npc" : {
           "id" : "garden gnome",
@@ -32813,11 +33254,6 @@
           "spellSlots" : [ ],
           "imagePath" : "images/npcs/new_1788421566015.jpg"
         },
-        "position" : {
-          "x" : 10,
-          "y" : 12
-        },
-        "inventory" : [ ],
         "combat" : {
           "maxHitPoints" : 100,
           "currentHitPoints" : 100,
@@ -33355,6 +33791,11 @@
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ {
+        "position" : {
+          "x" : 26,
+          "y" : 15
+        },
+        "inventory" : [ ],
         "kind" : "monster",
         "monster" : {
           "id" : "mimic",
@@ -33483,11 +33924,6 @@
           "spellSlots" : [ ],
           "imagePath" : "images/monsters/dungeonland-wardrobe.png"
         },
-        "position" : {
-          "x" : 26,
-          "y" : 15
-        },
-        "inventory" : [ ],
         "combat" : {
           "maxHitPoints" : 58,
           "currentHitPoints" : 58,
@@ -33550,6 +33986,11 @@
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ {
+        "position" : {
+          "x" : 3,
+          "y" : 16
+        },
+        "inventory" : [ ],
         "kind" : "monster",
         "monster" : {
           "id" : "mimic",
@@ -33678,11 +34119,6 @@
           "spellSlots" : [ ],
           "imagePath" : "images/monsters/dungeonland-toy-bed.png"
         },
-        "position" : {
-          "x" : 3,
-          "y" : 16
-        },
-        "inventory" : [ ],
         "combat" : {
           "maxHitPoints" : 58,
           "currentHitPoints" : 58,
@@ -33930,6 +34366,11 @@
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ {
+        "position" : {
+          "x" : 17,
+          "y" : 17
+        },
+        "inventory" : [ ],
         "kind" : "monster",
         "monster" : {
           "id" : "mimic",
@@ -34058,11 +34499,6 @@
           "spellSlots" : [ ],
           "imagePath" : "images/monsters/dungeonland-dresser.png"
         },
-        "position" : {
-          "x" : 17,
-          "y" : 17
-        },
-        "inventory" : [ ],
         "combat" : {
           "maxHitPoints" : 58,
           "currentHitPoints" : 58,
