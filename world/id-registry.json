@@ -1829,5 +1829,8 @@
   }, {
     "id" : "road-to-capital",
     "file" : "world/maps.json"
+  }, {
+    "id" : "capital",
+    "file" : "world/maps.json"
   } ]
 }
