@@ -1826,5 +1826,8 @@
   }, {
     "id" : "inside-of-vila",
     "file" : "world/maps.json"
+  }, {
+    "id" : "road-to-capital",
+    "file" : "world/maps.json"
   } ]
 }
