@@ -100768,7 +100768,18 @@
       "effect" : null,
       "occupants" : [ ]
     } ] ],
-    "layers" : [ ],
+    "layers" : [ {
+      "id" : "layer_1797165193142",
+      "label" : "Capital",
+      "imagePath" : "images/maps/capital/layer_1797165193142.png",
+      "fillColor" : null,
+      "x" : 0.0,
+      "y" : 0.0,
+      "width" : 80.0,
+      "height" : 80.0,
+      "opacity" : 1.0,
+      "zorder" : 0
+    } ],
     "drawings" : [ ],
     "groups" : [ ],
     "mapLinks" : [ ],
