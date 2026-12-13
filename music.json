@@ -113,6 +113,12 @@
     "tracks" : [ {
       "title" : "Jungle Village D&D TTRPG Music 1 Hour",
       "file" : "music/Jungle Village D&D TTRPG Music 1 Hour.mp3"
+    }, {
+      "title" : "The Jackson 5 I Want You Back on The Ed Sullivan Show",
+      "file" : "music/The Jackson 5 I Want You Back on The Ed Sullivan Show.mp3"
+    }, {
+      "title" : "Elvis Presley - Burning Love (Agent Elvis - Official Animated Music Video)",
+      "file" : "music/Elvis Presley - Burning Love (Agent Elvis - Official Animated Music Video).mp3"
     } ]
   } ],
   "sounds" : [ {
