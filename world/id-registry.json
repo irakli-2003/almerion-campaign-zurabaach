@@ -1820,5 +1820,11 @@
   }, {
     "id" : "vila",
     "file" : "world/maps.json"
+  }, {
+    "id" : "inside-vila",
+    "file" : "world/maps.json"
+  }, {
+    "id" : "inside-of-vila",
+    "file" : "world/maps.json"
   } ]
 }

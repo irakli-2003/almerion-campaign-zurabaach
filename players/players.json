@@ -2014,6 +2014,10 @@
       "spellId" : "iron fist",
       "rank" : 0,
       "active" : true
+    }, {
+      "spellId" : "NikasRunes1",
+      "rank" : 0,
+      "active" : true
     } ],
     "personalFeatures" : [ {
       "level" : 5,
@@ -2040,7 +2044,18 @@
     "currentHitPoints" : 55,
     "maxMana" : 0,
     "currentMana" : 0,
-    "activeEffects" : [ ],
+    "activeEffects" : [ {
+      "effectId" : "rage",
+      "name" : "Rage",
+      "description" : "+2 damage on Strength melee attacks, resistance to bludgeoning, piercing and slashing damage, advantage on Strength checks and saving throws. Ends early if you neither attack nor take damage for a round.",
+      "remainingRounds" : 10,
+      "damagePerRound" : 0,
+      "healingPerRound" : 0,
+      "source" : "Rage",
+      "meleeDamageBonus" : 2,
+      "resistances" : [ "bludgeoning", "piercing", "slashing" ],
+      "expired" : false
+    } ],
     "subclass" : "",
     "backstory" : "",
     "castingResource" : null,
@@ -2094,7 +2109,9 @@
       "extraFeatures" : "",
       "notes" : ""
     },
-    "featureUses" : { }
+    "featureUses" : {
+      "rage" : 1
+    }
   }, {
     "id" : "player-toren",
     "name" : "Toren Valebrick",

@@ -509,7 +509,7 @@
     }
   } ],
   "combatPlaylistId" : "combat",
-  "volume" : 15,
+  "volume" : 9,
   "effectsVolume" : 80,
   "shuffle" : false,
   "loop" : true
