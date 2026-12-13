@@ -1,0 +1,64 @@
+{
+  "version" : 1,
+  "grants" : [ {
+    "accountKey" : "_10dc__10d8__10d9__10dd__10da__10dd__10d6__10d8_",
+    "epoch" : 1,
+    "characterId" : "darius",
+    "grantedBy" : "eru",
+    "grantedAtMillis" : 1796072474157
+  }, {
+    "accountKey" : "bandzuka",
+    "epoch" : 1,
+    "characterId" : "player-cucaratcha",
+    "grantedBy" : "eru",
+    "grantedAtMillis" : 1796072479296
+  }, {
+    "accountKey" : "cruel_20_carrot",
+    "epoch" : 1,
+    "characterId" : "player-galevani",
+    "grantedBy" : "eru",
+    "grantedAtMillis" : 1796072489666
+  }, {
+    "accountKey" : "eru",
+    "epoch" : 1,
+    "characterId" : "player-durin-ironstitch",
+    "grantedBy" : "eru",
+    "grantedAtMillis" : 1796072492986
+  }, {
+    "accountKey" : "ladorman",
+    "epoch" : 1,
+    "characterId" : "player-balthazar",
+    "grantedBy" : "eru",
+    "grantedAtMillis" : 1796072498240
+  }, {
+    "accountKey" : "maghruta",
+    "epoch" : 1,
+    "characterId" : "player-toren",
+    "grantedBy" : "eru",
+    "grantedAtMillis" : 1796072502254
+  }, {
+    "accountKey" : "niba",
+    "epoch" : 1,
+    "characterId" : "player-da",
+    "grantedBy" : "eru",
+    "grantedAtMillis" : 1796072506041
+  }, {
+    "accountKey" : "silvan",
+    "epoch" : 1,
+    "characterId" : "player-silvan",
+    "grantedBy" : "eru",
+    "grantedAtMillis" : 1796072519542
+  }, {
+    "accountKey" : "sinne",
+    "epoch" : 1,
+    "characterId" : "player-sinne",
+    "grantedBy" : "eru",
+    "grantedAtMillis" : 1796072522580
+  }, {
+    "accountKey" : "tatuli2002",
+    "epoch" : 1,
+    "characterId" : "player-tasha",
+    "grantedBy" : "eru",
+    "grantedAtMillis" : 1796072527478
+  } ]
+}
