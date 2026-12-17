@@ -27332,7 +27332,7 @@
           "passwordSalt" : null,
           "imagePath" : "images/players/player-durin-ironstitch.jpeg",
           "playerName" : "",
-          "ownerUsername" : "",
+          "ownerUsername" : "ERU",
           "description" : "დურინი დაბალი, ფართომხრებიანი ჯუჯაა. გრძელი, მოწითალო-წაბლისფერი თმა ზურგზე ერთ ნაწნავად ჩამოუშვია, იმავე ფერის გრძელი წვერი კი ორ ნაწნავად აქვს შეკრული. სახის მარცხენა მხარეს საშინელი ძველი ჭრილობის ნაწიბური მოუჩანს. ნაწიბურის დიდ ნაწილს რკინის იმპლანტი {Iron Implant} ფარავს: რკინა ლოყასა და ყბაშია შეზრდილი და უკვე სხეულის ნაწილია, არა ნიღაბი. პირველი, რასაც დაჭრილები მასში ამჩნევენ, ხშირად მაინც მისი კეთილი ღიმილია. აცვია სადა თეთრი პერანგი და მძიმე ტყავის ქამარი, რომელზეც მისი სამუშაო იარაღები კიდია.\n\nჯიუტია და კარგი სასმელი უყვარს. კამათში ბოლო სიტყვას იშვიათად თმობს, მაგრამ დაჭრილთან მოთმინება არ ელევა. მშვიდ საღამოს კარგ ალს {Ale} სიამოვნებით სვამს და სანამ სხვას სადღეგრძელოს ეტყვის, მოსმენას ამჯობინებს.",
           "maxHitPoints" : 38,
           "currentHitPoints" : 38,
@@ -28407,7 +28407,7 @@
           "ownerUsername" : "Bandzuka",
           "description" : "Bounty hunter. Always finishes the hunt.\n\nResources:\n• Mana = revolver chambers. Max 6. Every Sixfold Judgment shot costs 1. The Gravitic Anchor Node refills all six chambers during a long rest — nobody can reload it by hand.\n• Singularity Round: 1 per short rest. Anchor Round: 1 per long rest. Their cooldowns are set to 100 rounds so they cannot be used again in the same fight.\n• Shot save DC (Crushing / Anchor): 13 (8 + proficiency 3 + DEX 2).\n\nPassives:\n• Sneak Attack (rogue, level 5): +3d6 once per turn on a hit with advantage, or when an ally stands next to the target.\n• Bound artifacts — the Sixfold Judgment only works while the Gravitic Anchor Node is attached to him.",
           "maxHitPoints" : 45,
-          "currentHitPoints" : 3,
+          "currentHitPoints" : 45,
           "maxMana" : 7,
           "currentMana" : 7,
           "activeEffects" : [ ],
@@ -28468,7 +28468,7 @@
         },
         "combat" : {
           "maxHitPoints" : 45,
-          "currentHitPoints" : 3,
+          "currentHitPoints" : 45,
           "maxMana" : 7,
           "currentMana" : 7,
           "gold" : 0,
@@ -28841,7 +28841,7 @@
           "ownerUsername" : "tatuli2002",
           "description" : "Tiefling cleric. Casts with spell slots (level 5: 4 × 1st, 3 × 2nd, 2 × 3rd), recovered on a long rest.\n\nPassives:\n• Healing Bonus: +2 HP on every healing spell she casts (the DM adds it; the app's flat healing values already use her numbers without it).\n• Passive Perception: 14\n• Passive Insight: 16\n• Passive Investigation: 9\n\nOnce per long rest: Divine Embrace.",
           "maxHitPoints" : 45,
-          "currentHitPoints" : 1,
+          "currentHitPoints" : 45,
           "maxMana" : 0,
           "currentMana" : 0,
           "activeEffects" : [ ],
@@ -28914,7 +28914,7 @@
         },
         "combat" : {
           "maxHitPoints" : 45,
-          "currentHitPoints" : 1,
+          "currentHitPoints" : 45,
           "maxMana" : 0,
           "currentMana" : 0,
           "gold" : 0,
@@ -30041,7 +30041,7 @@
           "ownerUsername" : "",
           "description" : "Neri \"Ratboy\" Venn (R-17) - Lightfoot halfling (rat-like), Rogue 5 (Arcane Trickster)\n\n. Passive Perception 15.\nProficiencies: light armour; simple weapons, hand crossbows, longswords, rapiers, shortswords; thieves' tools, disguise kit, forgery kit. Languages: Common, Halfling, Thieves' Cant.\n\nAttacks: Dagger +5, 1d4+2 piercing (thrown 6/18 m). Shortbow +5, 1d6+2 piercing (24/96 m).\nSpellcasting (INT): save DC 13, spell attack +5, three 1st-level slots.\n- Cantrips: Mage Hand, Minor Illusion, Frost Card (Ray of Frost - he throws a frozen playing card: +5 to hit, 2d8 cold at level 5, 18 m, target -3 m speed).\n- 1st level: Shield, Disguise Self, Silent Image (concentration), Charm Person.\n\nFeatures:\n- Sneak Attack 3d6 - once per turn, finesse or ranged weapon, with advantage or an ally next to the target.\n- Cunning Action - Dash, Disengage or Hide as a bonus action.\n- Uncanny Dodge - reaction, halve the damage of one attack he can see.\n- Mage Hand Legerdemain - invisible Mage Hand; can plant, lift and pick locks with it; bonus action to control.\n- Lucky - reroll a natural 1 on an attack, check or save.\n- Brave - advantage on saves against being frightened.\n- Halfling Nimbleness - moves through the space of anything larger than him.\n- Naturally Stealthy - can hide behind a creature at least one size larger.\n- Second Breakfast - if he eats during a short rest, he regains an extra 1d4 + 5 HP.\n\n",
           "maxHitPoints" : 27,
-          "currentHitPoints" : 2,
+          "currentHitPoints" : 27,
           "maxMana" : 0,
           "currentMana" : 0,
           "activeEffects" : [ ],
@@ -30106,7 +30106,7 @@
         },
         "combat" : {
           "maxHitPoints" : 27,
-          "currentHitPoints" : 2,
+          "currentHitPoints" : 27,
           "maxMana" : 0,
           "currentMana" : 0,
           "gold" : 0,
@@ -30683,7 +30683,7 @@
           "ownerUsername" : "sinne",
           "description" : "",
           "maxHitPoints" : 50,
-          "currentHitPoints" : 10,
+          "currentHitPoints" : 50,
           "maxMana" : 0,
           "currentMana" : 0,
           "activeEffects" : [ ],
@@ -30748,7 +30748,7 @@
         },
         "combat" : {
           "maxHitPoints" : 50,
-          "currentHitPoints" : 10,
+          "currentHitPoints" : 50,
           "maxMana" : 0,
           "currentMana" : 0,
           "gold" : 0,
@@ -31796,6 +31796,10 @@
             "spellId" : "iron fist",
             "rank" : 0,
             "active" : true
+          }, {
+            "spellId" : "NikasRunes1",
+            "rank" : 0,
+            "active" : true
           } ],
           "personalFeatures" : [ {
             "level" : 5,
@@ -31816,13 +31820,24 @@
           "passwordSalt" : "5f8720ae6cf06ab7b4174cdcbaa00da4",
           "imagePath" : "images/players/darius.jpeg",
           "playerName" : "nika",
-          "ownerUsername" : "",
+          "ownerUsername" : "ნიკოლოზი",
           "description" : "მაღალი, დაკუნთული ბარბაროსი მეომარი რომელიც არ ატარებს აბჯარს.\n\nRage (გაცოფება) არის ბარბარიანის მთავარი უნარი. ის იძლევა ძალას და გამძლეობას ბრძოლაში.\n\nროგორ ჩაირთვება\n\nჩართავ bonus action-ით, ანუ დარტყმასაც მოასწრებ იმავე სვლაში.\nგრძელდება 1 წუთი (10 რაუნდი).\nდარიუსს 5 დონეზე აქვს 3 გამოყენება, რომლებიც long rest-ზე ბრუნდება.\n\nრას იძლევა\n\nAdvantage Strength-ის შემოწმებებსა და Strength save-ებზე.\n+2 damage ყოველ ახლო ბრძოლის დარტყმაზე Strength-ით. მუშტის დარტყმაზეც მუშაობს.\nწინააღმდეგობა (resistance) bludgeoning, piercing და slashing damage-ის მიმართ. ეს ნიშნავს, რომ ამ ტიპის დაზიანებას ნახევარს იღებს.\n\nრა არ შეუძლია გაცოფებისას\n\nსპელების ჩამოგდება და კონცენტრაცია.\nმძიმე აბჯარში ვერ ჩაირთვება. დარიუსს აბჯარი არ აქვს, ამიტომ პრობლემა არ არის.\n\nროდის წყდება\n\n1 წუთის შემდეგ.\nთუ გონებას დაკარგავ.\nთუ შენი სვლის ბოლოს არავისთვის გიტევია და თავად არ დაგიზიანებიათ ბოლო სვლის შემდეგ. ამიტომ ბრძოლაში მაინც უნდა იყო აქტიური.\nშეგიძლია bonus action-ით თავადაც გამორთო.\n\nშეუიარაღებელი ხელით შეტევა მასზე ყოველთვის მოქმედებს როგორც 1d4\n\nშეუძლია მოქმედების გამოყენების გარეშე, ბონუს მოქმედებით გააკავოს მოწინააღმდეგე.",
           "maxHitPoints" : 59,
-          "currentHitPoints" : 4,
+          "currentHitPoints" : 55,
           "maxMana" : 0,
           "currentMana" : 0,
-          "activeEffects" : [ ],
+          "activeEffects" : [ {
+            "effectId" : "rage",
+            "name" : "Rage",
+            "description" : "+2 damage on Strength melee attacks, resistance to bludgeoning, piercing and slashing damage, advantage on Strength checks and saving throws. Ends early if you neither attack nor take damage for a round.",
+            "remainingRounds" : 10,
+            "damagePerRound" : 0,
+            "healingPerRound" : 0,
+            "source" : "Rage",
+            "meleeDamageBonus" : 2,
+            "resistances" : [ "bludgeoning", "piercing", "slashing" ],
+            "expired" : false
+          } ],
           "subclass" : "",
           "backstory" : "",
           "castingResource" : null,
@@ -31876,11 +31891,13 @@
             "extraFeatures" : "",
             "notes" : ""
           },
-          "featureUses" : { }
+          "featureUses" : {
+            "rage" : 1
+          }
         },
         "combat" : {
           "maxHitPoints" : 59,
-          "currentHitPoints" : 4,
+          "currentHitPoints" : 55,
           "maxMana" : 0,
           "currentMana" : 0,
           "gold" : 0,
@@ -31902,9 +31919,22 @@
           "speedSeeded" : true,
           "movementUsed" : 2,
           "deathSaveSuccesses" : 0,
-          "activeEffects" : [ ],
+          "activeEffects" : [ {
+            "effectId" : "rage",
+            "name" : "Rage",
+            "description" : "+2 damage on Strength melee attacks, resistance to bludgeoning, piercing and slashing damage, advantage on Strength checks and saving throws. Ends early if you neither attack nor take damage for a round.",
+            "remainingRounds" : 10,
+            "damagePerRound" : 0,
+            "healingPerRound" : 0,
+            "source" : "Rage",
+            "meleeDamageBonus" : 2,
+            "resistances" : [ "bludgeoning", "piercing", "slashing" ],
+            "expired" : false
+          } ],
           "cooldowns" : { },
-          "featureUses" : { },
+          "featureUses" : {
+            "rage" : 1
+          },
           "resistances" : [ ],
           "enduranceFeature" : null,
           "featureSpeedBonus" : 15,
@@ -32354,7 +32384,7 @@
           "passwordSalt" : "8d627c852991983ced09d03dc1f46605",
           "imagePath" : "images/players/player-toren.jpg",
           "playerName" : "Giorgi",
-          "ownerUsername" : "",
+          "ownerUsername" : "maghruta",
           "description" : "22 years, 185 cm. Young human noble engineer of House Valebrick - curious, suspicious, heavily sarcastic, composed and educated. Carries a 32-36 kg portable field workshop on his back with a Resonance Core and a removable stationary Bolt Repeater. \"Don't ask what humans were given. Ask what we built.\"",
           "maxHitPoints" : 45,
           "currentHitPoints" : 5,
@@ -37728,7 +37758,7 @@
           "classId" : "rogue",
           "raceId" : "wood-elf",
           "level" : 6,
-          "xp" : 130,
+          "xp" : 230,
           "upgrades" : {
             "earned" : 5,
             "unlocks" : [ {
@@ -37987,7 +38017,7 @@
           "ownerUsername" : "NiBa",
           "description" : "მამრი ტყის ელფი; სიმაღლე 1.84 მ. მუქი, არეული თმა, დაკვირვებული მზერა და გაცვეთილი ტყავის აბჯარი. ხელში დედის ორი ხანჯალი, ზურგზე მამის მოკლე მშვილდი.\n\nჩუმი დუელისტი: ჯერ აკვირდება ნაბიჯს, სუნთქვასა და წონასწორობას, შემდეგ ახლო მანძილზე ჭრის და პოზიციას იცვლის. არ იყენებს მაგიას, ცეცხლსასროლ იარაღს ან ილუზიებს. მისი მაღალი Charisma მშვიდ თავდაჯერებასა და მკაფიო ნებას აღნიშნავს, არა მხიარულებას.\n\nიშვიათად გრძნობს იმას, რასაც სხვები; ეს პიროვნული თავისებურებაა და არა ემოციების სრული არქონა ან შიშისგან იმუნიტეტი.",
           "maxHitPoints" : 37,
-          "currentHitPoints" : 37,
+          "currentHitPoints" : 7,
           "maxMana" : 0,
           "currentMana" : 0,
           "activeEffects" : [ ],
@@ -38061,7 +38091,7 @@
         },
         "combat" : {
           "maxHitPoints" : 37,
-          "currentHitPoints" : 37,
+          "currentHitPoints" : 7,
           "maxMana" : 0,
           "currentMana" : 0,
           "gold" : 10,
@@ -38182,7 +38212,7 @@
           "classId" : "bard",
           "raceId" : "human",
           "level" : 6,
-          "xp" : 130,
+          "xp" : 230,
           "upgrades" : {
             "earned" : 5,
             "unlocks" : [ {
@@ -38619,7 +38649,7 @@
           "classId" : "rogue",
           "raceId" : "human",
           "level" : 6,
-          "xp" : 40,
+          "xp" : 140,
           "upgrades" : {
             "earned" : 5,
             "unlocks" : [ {
@@ -39134,7 +39164,7 @@
           "classId" : "fighter",
           "raceId" : "human",
           "level" : 6,
-          "xp" : 130,
+          "xp" : 230,
           "upgrades" : {
             "earned" : 5,
             "unlocks" : [ {
@@ -39473,7 +39503,7 @@
           "ownerUsername" : "Cruel Carrot",
           "description" : "Duelist.\n\nWeapons:\n• Ladies' Blade — no bonus to hit, 1d6 piercing. On a hit: even damage roll → damage doubled, odd → damage halved (rounded up).\n• Forgotten Blade — +3 to hit, 1d8 slashing.\n• Dual (both blades equipped) — +5 to hit, 1d8 + 1d6 (use the Dual Blade Strike action). The Ladies' Blade d6 still follows the even/odd rule.\n\nTreasure & inventory: Explorer's Pack, Simple Clothes, Visage (glasses), 40 BP, Philter of Love, Dust Powder, Advantage: Wisdom, Null Monet.\n\nPassives:\n• Break Enemy Defense — 20% chance on each hit (d100 ≤ 20) to reduce the target's AC by 1 until the end of the fight.\n• Battle Awareness — automatically enters battle stance when a fight starts; predicts the enemy's first strike and gets one free Dodge against it.\n• Combat Momentum — each successful hit adds +1 damage to his following hits, stacking until the end of the battle.\n• Parry & Counter — when attacked in melee roll d100: 1–25 parry and counterattack (counter lands on 50%), 26–45 parry only, 46–65 counterattack only, 66–100 nothing.\n\nSuper attack: T.L.K.O. (the move only Maghro knows) — see the T.L.K.O. action.",
           "maxHitPoints" : 52,
-          "currentHitPoints" : 52,
+          "currentHitPoints" : 0,
           "maxMana" : 0,
           "currentMana" : 0,
           "activeEffects" : [ ],
@@ -39519,7 +39549,7 @@
             "hitDice" : "",
             "temporaryHitPoints" : 0,
             "deathSaveSuccesses" : 0,
-            "deathSaveFailures" : 0,
+            "deathSaveFailures" : 3,
             "inspiration" : false,
             "spellcastingAbility" : null,
             "spellSaveDc" : null,
@@ -39538,14 +39568,14 @@
         },
         "combat" : {
           "maxHitPoints" : 52,
-          "currentHitPoints" : 52,
+          "currentHitPoints" : 0,
           "maxMana" : 0,
           "currentMana" : 0,
           "gold" : 0,
           "initiative" : 10,
-          "deathSaveFailures" : 0,
+          "deathSaveFailures" : 3,
           "downed" : false,
-          "dead" : false,
+          "dead" : true,
           "xpRewardId" : null,
           "killXp" : 0,
           "sharedXp" : 0,
@@ -39572,7 +39602,7 @@
           "featureSpeedBonus" : 0,
           "castingResource" : null,
           "spellSlots" : [ ],
-          "actingThisRound" : true
+          "actingThisRound" : false
         },
         "instanceId" : "0ce20b86-6379-4cc8-b86c-aced4b0e41aa",
         "symbol" : "P"
@@ -39594,7 +39624,7 @@
           "classId" : "barbarian",
           "raceId" : "human",
           "level" : 6,
-          "xp" : 150,
+          "xp" : 290,
           "upgrades" : {
             "earned" : 5,
             "unlocks" : [ {
@@ -39780,6 +39810,10 @@
             "spellId" : "iron fist",
             "rank" : 0,
             "active" : true
+          }, {
+            "spellId" : "NikasRunes1",
+            "rank" : 0,
+            "active" : true
           } ],
           "personalFeatures" : [ {
             "level" : 5,
@@ -39800,13 +39834,24 @@
           "passwordSalt" : "5f8720ae6cf06ab7b4174cdcbaa00da4",
           "imagePath" : "images/players/darius.jpeg",
           "playerName" : "nika",
-          "ownerUsername" : "",
+          "ownerUsername" : "ნიკოლოზი",
           "description" : "მაღალი, დაკუნთული ბარბაროსი მეომარი რომელიც არ ატარებს აბჯარს.\n\nRage (გაცოფება) არის ბარბარიანის მთავარი უნარი. ის იძლევა ძალას და გამძლეობას ბრძოლაში.\n\nროგორ ჩაირთვება\n\nჩართავ bonus action-ით, ანუ დარტყმასაც მოასწრებ იმავე სვლაში.\nგრძელდება 1 წუთი (10 რაუნდი).\nდარიუსს 5 დონეზე აქვს 3 გამოყენება, რომლებიც long rest-ზე ბრუნდება.\n\nრას იძლევა\n\nAdvantage Strength-ის შემოწმებებსა და Strength save-ებზე.\n+2 damage ყოველ ახლო ბრძოლის დარტყმაზე Strength-ით. მუშტის დარტყმაზეც მუშაობს.\nწინააღმდეგობა (resistance) bludgeoning, piercing და slashing damage-ის მიმართ. ეს ნიშნავს, რომ ამ ტიპის დაზიანებას ნახევარს იღებს.\n\nრა არ შეუძლია გაცოფებისას\n\nსპელების ჩამოგდება და კონცენტრაცია.\nმძიმე აბჯარში ვერ ჩაირთვება. დარიუსს აბჯარი არ აქვს, ამიტომ პრობლემა არ არის.\n\nროდის წყდება\n\n1 წუთის შემდეგ.\nთუ გონებას დაკარგავ.\nთუ შენი სვლის ბოლოს არავისთვის გიტევია და თავად არ დაგიზიანებიათ ბოლო სვლის შემდეგ. ამიტომ ბრძოლაში მაინც უნდა იყო აქტიური.\nშეგიძლია bonus action-ით თავადაც გამორთო.\n\nშეუიარაღებელი ხელით შეტევა მასზე ყოველთვის მოქმედებს როგორც 1d4\n\nშეუძლია მოქმედების გამოყენების გარეშე, ბონუს მოქმედებით გააკავოს მოწინააღმდეგე.",
           "maxHitPoints" : 59,
-          "currentHitPoints" : 59,
+          "currentHitPoints" : 55,
           "maxMana" : 0,
           "currentMana" : 0,
-          "activeEffects" : [ ],
+          "activeEffects" : [ {
+            "effectId" : "rage",
+            "name" : "Rage",
+            "description" : "+2 damage on Strength melee attacks, resistance to bludgeoning, piercing and slashing damage, advantage on Strength checks and saving throws. Ends early if you neither attack nor take damage for a round.",
+            "remainingRounds" : 10,
+            "damagePerRound" : 0,
+            "healingPerRound" : 0,
+            "source" : "Rage",
+            "meleeDamageBonus" : 2,
+            "resistances" : [ "bludgeoning", "piercing", "slashing" ],
+            "expired" : false
+          } ],
           "subclass" : "",
           "backstory" : "",
           "castingResource" : null,
@@ -39860,11 +39905,13 @@
             "extraFeatures" : "",
             "notes" : ""
           },
-          "featureUses" : { }
+          "featureUses" : {
+            "rage" : 1
+          }
         },
         "combat" : {
           "maxHitPoints" : 59,
-          "currentHitPoints" : 59,
+          "currentHitPoints" : 55,
           "maxMana" : 0,
           "currentMana" : 0,
           "gold" : 0,
@@ -39886,9 +39933,22 @@
           "speedSeeded" : true,
           "movementUsed" : 0,
           "deathSaveSuccesses" : 0,
-          "activeEffects" : [ ],
+          "activeEffects" : [ {
+            "effectId" : "rage",
+            "name" : "Rage",
+            "description" : "+2 damage on Strength melee attacks, resistance to bludgeoning, piercing and slashing damage, advantage on Strength checks and saving throws. Ends early if you neither attack nor take damage for a round.",
+            "remainingRounds" : 10,
+            "damagePerRound" : 0,
+            "healingPerRound" : 0,
+            "source" : "Rage",
+            "meleeDamageBonus" : 2,
+            "resistances" : [ "bludgeoning", "piercing", "slashing" ],
+            "expired" : false
+          } ],
           "cooldowns" : { },
-          "featureUses" : { },
+          "featureUses" : {
+            "rage" : 1
+          },
           "resistances" : [ ],
           "enduranceFeature" : null,
           "featureSpeedBonus" : 15,
@@ -40021,7 +40081,7 @@
           "classId" : "artificer",
           "raceId" : "human",
           "level" : 6,
-          "xp" : 130,
+          "xp" : 230,
           "upgrades" : {
             "earned" : 5,
             "unlocks" : [ {
@@ -40443,10 +40503,10 @@
           "passwordSalt" : "8d627c852991983ced09d03dc1f46605",
           "imagePath" : "images/players/player-toren.jpg",
           "playerName" : "Giorgi",
-          "ownerUsername" : "",
+          "ownerUsername" : "maghruta",
           "description" : "22 years, 185 cm. Young human noble engineer of House Valebrick - curious, suspicious, heavily sarcastic, composed and educated. Carries a 32-36 kg portable field workshop on his back with a Resonance Core and a removable stationary Bolt Repeater. \"Don't ask what humans were given. Ask what we built.\"",
           "maxHitPoints" : 45,
-          "currentHitPoints" : 45,
+          "currentHitPoints" : 5,
           "maxMana" : 0,
           "currentMana" : 0,
           "activeEffects" : [ ],
@@ -40463,7 +40523,7 @@
             "current" : 1
           } ],
           "knownBlueprints" : [ "bp-smoke-canister", "bp-tripwire-alarm", "bp-grapnel-launcher", "bp-sticky-foam", "bp-messenger-beetle", "bp-thermal-smoke-grenade", "bp-scalding-bolts", "bp-flash-bomb", "bp-steam-jet-gauntlet", "bp-thermal-grenade", "bp-pressure-ram", "bp-steam-capsule", "bp-thermal-capsule" ],
-          "furnaceFuel" : 2,
+          "furnaceFuel" : 3,
           "cooldowns" : { },
           "skills" : {
             "custom" : { },
@@ -40517,7 +40577,7 @@
         },
         "combat" : {
           "maxHitPoints" : 45,
-          "currentHitPoints" : 45,
+          "currentHitPoints" : 5,
           "maxMana" : 0,
           "currentMana" : 0,
           "gold" : 0,
@@ -40844,7 +40904,7 @@
           "classId" : "rogue",
           "raceId" : "lightfoot-halfling",
           "level" : 6,
-          "xp" : 120,
+          "xp" : 240,
           "upgrades" : {
             "earned" : 5,
             "unlocks" : [ {
@@ -41377,7 +41437,7 @@
           "classId" : "warlock",
           "raceId" : "sinne-shapeshifter",
           "level" : 6,
-          "xp" : 150,
+          "xp" : 250,
           "upgrades" : {
             "earned" : 5,
             "unlocks" : [ {
@@ -41867,7 +41927,7 @@
           "classId" : "cleric",
           "raceId" : "tiefling",
           "level" : 6,
-          "xp" : 130,
+          "xp" : 230,
           "upgrades" : {
             "earned" : 5,
             "unlocks" : [ {
@@ -42266,7 +42326,7 @@
           "climbSpeed" : 0,
           "swimSpeed" : 0,
           "speedSeeded" : true,
-          "movementUsed" : 7,
+          "movementUsed" : 4,
           "deathSaveSuccesses" : 0,
           "activeEffects" : [ ],
           "cooldowns" : { },
