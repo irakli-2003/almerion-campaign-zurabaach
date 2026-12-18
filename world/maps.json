@@ -25724,151 +25724,181 @@
     "height" : 20,
     "grid" : [ [ {
       "passable" : false,
+      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : false,
+      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : false,
+      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : false,
+      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : false,
+      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : false,
+      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : false,
+      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : false,
+      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : false,
+      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : false,
+      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : false,
+      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : false,
+      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : false,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : false,
+      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : false,
+      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : false,
+      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : false,
+      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : false,
+      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : false,
+      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : false,
+      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : false,
+      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : false,
+      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : false,
+      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : false,
+      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : false,
+      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : false,
+      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : false,
+      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : false,
+      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     } ], [ {
       "passable" : false,
+      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : true,
       "terrain" : "CLIMB",
       "effect" : null,
       "occupants" : [ {
@@ -26022,61 +26052,73 @@
       } ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "CLIMB",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "CLIMB",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "CLIMB",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "CLIMB",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "CLIMB",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "CLIMB",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "CLIMB",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "CLIMB",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "CLIMB",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "CLIMB",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "CLIMB",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : true,
       "terrain" : "CLIMB",
       "effect" : null,
       "occupants" : [ {
@@ -26242,101 +26284,121 @@
       } ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "CLIMB",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "CLIMB",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "CLIMB",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : true,
       "terrain" : "CLIMB",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "CLIMB",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "CLIMB",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "CLIMB",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "CLIMB",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "CLIMB",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "CLIMB",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "CLIMB",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "CLIMB",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "CLIMB",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : false,
+      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     } ], [ {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ {
@@ -26512,36 +26574,43 @@
       } ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "CLIMB",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ {
@@ -26717,286 +26786,336 @@
       } ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "CLIMB",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "CLIMB",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "CLIMB",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : false,
+      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     } ], [ {
       "passable" : false,
+      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "CLIMB",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "CLIMB",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "CLIMB",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : false,
+      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     } ], [ {
       "passable" : false,
+      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
-      "terrain" : "NORMAL",
-      "effect" : null,
-      "occupants" : [ ]
-    }, {
-      "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ {
         "position" : {
-          "x" : 12,
+          "x" : 11,
           "y" : 4
         },
         "inventory" : [ ],
@@ -27416,7 +27535,7 @@
           "climbSpeed" : 0,
           "swimSpeed" : 0,
           "speedSeeded" : true,
-          "movementUsed" : 2,
+          "movementUsed" : 5,
           "deathSaveSuccesses" : 0,
           "activeEffects" : [ ],
           "cooldowns" : { },
@@ -27433,131 +27552,163 @@
       } ]
     }, {
       "passable" : true,
+      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
+      "terrain" : "NORMAL",
+      "effect" : null,
+      "occupants" : [ ]
+    }, {
+      "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : false,
+      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     } ], [ {
       "passable" : false,
+      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ {
@@ -27629,126 +27780,151 @@
       } ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : false,
+      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     } ], [ {
       "passable" : false,
+      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ {
@@ -27820,26 +27996,31 @@
       } ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
@@ -28010,121 +28191,145 @@
       } ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : false,
+      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     } ], [ {
       "passable" : false,
+      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ {
@@ -28505,21 +28710,25 @@
       } ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ {
@@ -28963,36 +29172,43 @@
       } ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ {
@@ -29168,81 +29384,97 @@
       } ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : false,
+      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     } ], [ {
       "passable" : false,
+      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ {
@@ -29674,6 +29906,7 @@
       } ]
     }, {
       "passable" : true,
+      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ {
@@ -30147,6 +30380,7 @@
       } ]
     }, {
       "passable" : true,
+      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ {
@@ -30218,121 +30452,145 @@
       } ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : false,
+      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     } ], [ {
       "passable" : false,
+      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ {
@@ -30404,11 +30662,13 @@
       } ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ {
@@ -30789,6 +31049,7 @@
       } ]
     }, {
       "passable" : true,
+      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ {
@@ -30939,6 +31200,7 @@
       } ]
     }, {
       "passable" : true,
+      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ {
@@ -31010,6 +31272,7 @@
       } ]
     }, {
       "passable" : true,
+      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ {
@@ -31404,16 +31667,19 @@
       } ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "DIFFICULT",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "DIFFICULT",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : true,
       "terrain" : "DIFFICULT",
       "effect" : null,
       "occupants" : [ {
@@ -31485,116 +31751,139 @@
       } ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : false,
+      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     } ], [ {
       "passable" : false,
+      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ {
@@ -31947,6 +32236,7 @@
       } ]
     }, {
       "passable" : true,
+      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ {
@@ -32505,126 +32795,151 @@
       } ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "DIFFICULT",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "DIFFICULT",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : false,
+      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     } ], [ {
       "passable" : false,
+      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ {
@@ -32696,31 +33011,37 @@
       } ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "DIFFICULT",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : true,
       "terrain" : "DIFFICULT",
       "effect" : null,
       "occupants" : [ {
@@ -32792,31 +33113,37 @@
       } ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "DIFFICULT",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ {
@@ -32992,81 +33319,97 @@
       } ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : false,
+      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     } ], [ {
       "passable" : false,
+      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ {
@@ -33242,16 +33585,19 @@
       } ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ {
@@ -33323,501 +33669,601 @@
       } ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : false,
+      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     } ], [ {
       "passable" : false,
+      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : false,
+      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     } ], [ {
       "passable" : false,
+      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : false,
+      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     } ], [ {
       "passable" : false,
+      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ {
@@ -33993,26 +34439,31 @@
       } ]
     }, {
       "passable" : false,
+      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     } ], [ {
       "passable" : false,
+      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ {
@@ -34188,211 +34639,253 @@
       } ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : false,
+      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : false,
+      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : false,
+      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : false,
+      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : false,
+      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     } ], [ {
       "passable" : false,
+      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : false,
+      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : false,
+      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : false,
+      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : false,
+      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ {
@@ -34568,331 +35061,397 @@
       } ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : false,
+      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     } ], [ {
       "passable" : false,
+      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : false,
+      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : false,
+      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : false,
+      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : false,
+      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
+      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : false,
+      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     } ], [ {
       "passable" : false,
+      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : false,
+      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : false,
+      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : false,
+      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : false,
+      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : false,
+      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : false,
+      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : false,
+      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : false,
+      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : false,
+      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : false,
+      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : false,
+      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : false,
+      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : false,
+      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : false,
+      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : false,
+      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : false,
+      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : false,
+      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : false,
+      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : false,
+      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : false,
+      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : false,
+      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : false,
+      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : false,
+      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : false,
+      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : false,
+      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : false,
+      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : false,
+      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
