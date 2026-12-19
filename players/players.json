@@ -1,5 +1,6 @@
 {
   "players" : [ {
+    "sightRange" : 8,
     "id" : "player-balthazar",
     "name" : "Balthazar Boombard",
     "classId" : "bard",
@@ -364,6 +365,7 @@
       "charisma" : 0
     }
   }, {
+    "sightRange" : 8,
     "id" : "player-silvan",
     "name" : "Silvan",
     "classId" : "ranger",
@@ -703,6 +705,7 @@
     },
     "featureUses" : { }
   }, {
+    "sightRange" : 8,
     "id" : "player-cucaratcha",
     "name" : "Zoinks - El Cucaratcha",
     "classId" : "rogue",
@@ -1034,6 +1037,7 @@
     },
     "featureUses" : { }
   }, {
+    "sightRange" : 8,
     "id" : "player-lavenos",
     "name" : "Lavenos",
     "classId" : "fighter",
@@ -1441,6 +1445,7 @@
     },
     "featureUses" : { }
   }, {
+    "sightRange" : 8,
     "id" : "player-tasha",
     "name" : "Tasha",
     "classId" : "cleric",
@@ -1823,6 +1828,7 @@
     },
     "featureUses" : { }
   }, {
+    "sightRange" : 8,
     "id" : "darius",
     "name" : "Darius",
     "classId" : "barbarian",
@@ -2113,6 +2119,7 @@
       "rage" : 1
     }
   }, {
+    "sightRange" : 8,
     "id" : "player-toren",
     "name" : "Toren Valebrick",
     "classId" : "artificer",
@@ -2612,6 +2619,7 @@
       "bolt-repeater" : 1
     }
   }, {
+    "sightRange" : 8,
     "id" : "player-elros",
     "name" : "Elros",
     "classId" : "wizard",
@@ -2982,6 +2990,7 @@
     },
     "featureUses" : { }
   }, {
+    "sightRange" : 8,
     "id" : "player-ratboy",
     "name" : "\"Ratboy\" Venn",
     "classId" : "rogue",
@@ -3402,6 +3411,7 @@
     },
     "featureUses" : { }
   }, {
+    "sightRange" : 8,
     "id" : "player-sinne",
     "name" : "Sinne",
     "classId" : "warlock",
@@ -3729,6 +3739,7 @@
     },
     "featureUses" : { }
   }, {
+    "sightRange" : 8,
     "id" : "player-da",
     "name" : "Da",
     "classId" : "rogue",
@@ -4065,6 +4076,7 @@
       "charisma" : 0
     }
   }, {
+    "sightRange" : 8,
     "id" : "player-uriel",
     "name" : "Uriel",
     "classId" : "fighter",
@@ -4262,6 +4274,7 @@
     },
     "featureUses" : { }
   }, {
+    "sightRange" : 8,
     "id" : "player-galevani",
     "name" : "Galevani",
     "classId" : "shieldwright",
@@ -4644,6 +4657,7 @@
     },
     "featureUses" : { }
   }, {
+    "sightRange" : 8,
     "id" : "player-durin-ironstitch",
     "name" : "Durin the Ironstitch",
     "classId" : "sorcerer",
