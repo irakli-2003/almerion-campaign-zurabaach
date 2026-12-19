@@ -25796,7 +25796,6 @@
       "occupants" : [ ]
     }, {
       "passable" : false,
-      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
@@ -25898,7 +25897,6 @@
       "occupants" : [ ]
     }, {
       "passable" : true,
-      "sightBlocking" : true,
       "terrain" : "CLIMB",
       "effect" : null,
       "occupants" : [ {
@@ -26118,7 +26116,6 @@
       "occupants" : [ ]
     }, {
       "passable" : true,
-      "sightBlocking" : true,
       "terrain" : "CLIMB",
       "effect" : null,
       "occupants" : [ {
@@ -26398,7 +26395,6 @@
       "occupants" : [ ]
     }, {
       "passable" : true,
-      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ {
@@ -26610,7 +26606,6 @@
       "occupants" : [ ]
     }, {
       "passable" : true,
-      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ {
@@ -27110,7 +27105,6 @@
       "occupants" : [ ]
     }, {
       "passable" : true,
-      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ {
@@ -27121,6 +27115,7 @@
         "inventory" : [ ],
         "kind" : "player",
         "character" : {
+          "sightRange" : 8,
           "id" : "player-durin-ironstitch",
           "name" : "Durin the Ironstitch",
           "classId" : "sorcerer",
@@ -27552,7 +27547,6 @@
       } ]
     }, {
       "passable" : true,
-      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
@@ -27702,13 +27696,11 @@
       "occupants" : [ ]
     }, {
       "passable" : true,
-      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
     }, {
       "passable" : true,
-      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ {
@@ -27924,7 +27916,6 @@
       "occupants" : [ ]
     }, {
       "passable" : true,
-      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ {
@@ -28329,7 +28320,6 @@
       "occupants" : [ ]
     }, {
       "passable" : true,
-      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ {
@@ -28340,6 +28330,7 @@
         "inventory" : [ ],
         "kind" : "player",
         "character" : {
+          "sightRange" : 8,
           "id" : "player-cucaratcha",
           "name" : "Zoinks - El Cucaratcha",
           "classId" : "rogue",
@@ -28728,7 +28719,6 @@
       "occupants" : [ ]
     }, {
       "passable" : true,
-      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ {
@@ -28739,6 +28729,7 @@
         "inventory" : [ ],
         "kind" : "player",
         "character" : {
+          "sightRange" : 8,
           "id" : "player-tasha",
           "name" : "Tasha",
           "classId" : "cleric",
@@ -29208,7 +29199,6 @@
       "occupants" : [ ]
     }, {
       "passable" : true,
-      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ {
@@ -29474,7 +29464,6 @@
       "occupants" : [ ]
     }, {
       "passable" : true,
-      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ {
@@ -29485,6 +29474,7 @@
         "inventory" : [ ],
         "kind" : "player",
         "character" : {
+          "sightRange" : 8,
           "id" : "player-galevani",
           "name" : "Galevani",
           "classId" : "shieldwright",
@@ -29906,7 +29896,6 @@
       } ]
     }, {
       "passable" : true,
-      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ {
@@ -29917,6 +29906,7 @@
         "inventory" : [ ],
         "kind" : "player",
         "character" : {
+          "sightRange" : 8,
           "id" : "player-ratboy",
           "name" : "\"Ratboy\" Venn",
           "classId" : "rogue",
@@ -30380,7 +30370,6 @@
       } ]
     }, {
       "passable" : true,
-      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ {
@@ -30590,7 +30579,6 @@
       "occupants" : [ ]
     }, {
       "passable" : true,
-      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ {
@@ -30668,7 +30656,6 @@
       "occupants" : [ ]
     }, {
       "passable" : true,
-      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ {
@@ -30679,6 +30666,7 @@
         "inventory" : [ ],
         "kind" : "player",
         "character" : {
+          "sightRange" : 8,
           "id" : "player-sinne",
           "name" : "Sinne",
           "classId" : "warlock",
@@ -31049,7 +31037,6 @@
       } ]
     }, {
       "passable" : true,
-      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ {
@@ -31200,7 +31187,6 @@
       } ]
     }, {
       "passable" : true,
-      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ {
@@ -31272,7 +31258,6 @@
       } ]
     }, {
       "passable" : true,
-      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ {
@@ -31283,6 +31268,7 @@
         "inventory" : [ ],
         "kind" : "player",
         "character" : {
+          "sightRange" : 8,
           "id" : "player-da",
           "name" : "Da",
           "classId" : "rogue",
@@ -31679,7 +31665,6 @@
       "occupants" : [ ]
     }, {
       "passable" : true,
-      "sightBlocking" : true,
       "terrain" : "DIFFICULT",
       "effect" : null,
       "occupants" : [ {
@@ -31763,7 +31748,6 @@
       "occupants" : [ ]
     }, {
       "passable" : true,
-      "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
@@ -31775,7 +31759,6 @@
       "occupants" : [ ]
     }, {
       "passable" : true,
-      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ ]
@@ -31883,7 +31866,6 @@
       "occupants" : [ ]
     }, {
       "passable" : true,
-      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ {
@@ -31894,6 +31876,7 @@
         "inventory" : [ ],
         "kind" : "player",
         "character" : {
+          "sightRange" : 8,
           "id" : "darius",
           "name" : "Darius",
           "classId" : "barbarian",
@@ -32236,7 +32219,6 @@
       } ]
     }, {
       "passable" : true,
-      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ {
@@ -32247,6 +32229,7 @@
         "inventory" : [ ],
         "kind" : "player",
         "character" : {
+          "sightRange" : 8,
           "id" : "player-toren",
           "name" : "Toren Valebrick",
           "classId" : "artificer",
@@ -32939,7 +32922,6 @@
       "occupants" : [ ]
     }, {
       "passable" : true,
-      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ {
@@ -33041,7 +33023,6 @@
       "occupants" : [ ]
     }, {
       "passable" : true,
-      "sightBlocking" : true,
       "terrain" : "DIFFICULT",
       "effect" : null,
       "occupants" : [ {
@@ -33143,7 +33124,6 @@
       "occupants" : [ ]
     }, {
       "passable" : true,
-      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ {
@@ -33409,7 +33389,6 @@
       "occupants" : [ ]
     }, {
       "passable" : true,
-      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ {
@@ -33597,7 +33576,6 @@
       "occupants" : [ ]
     }, {
       "passable" : true,
-      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ {
@@ -34463,7 +34441,6 @@
       "occupants" : [ ]
     }, {
       "passable" : true,
-      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ {
@@ -34885,7 +34862,6 @@
       "occupants" : [ ]
     }, {
       "passable" : true,
-      "sightBlocking" : true,
       "terrain" : "NORMAL",
       "effect" : null,
       "occupants" : [ {
