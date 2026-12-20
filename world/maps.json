@@ -33153,15 +33153,9 @@
       "sightBlocking" : false,
       "terrain" : "NORMAL",
       "effect" : null,
-      "occupants" : [ ]
-    }, {
-      "passable" : true,
-      "sightBlocking" : false,
-      "terrain" : "NORMAL",
-      "effect" : null,
       "occupants" : [ {
         "position" : {
-          "x" : 13,
+          "x" : 12,
           "y" : 12
         },
         "inventory" : [ ],
@@ -33582,7 +33576,7 @@
           "climbSpeed" : 0,
           "swimSpeed" : 0,
           "speedSeeded" : true,
-          "movementUsed" : 5,
+          "movementUsed" : 1,
           "deathSaveSuccesses" : 0,
           "activeEffects" : [ ],
           "cooldowns" : { },
@@ -33597,6 +33591,12 @@
         "instanceId" : "5feee058-5170-4009-9a52-cbe01b32313f",
         "symbol" : "P"
       } ]
+    }, {
+      "passable" : true,
+      "sightBlocking" : false,
+      "terrain" : "NORMAL",
+      "effect" : null,
+      "occupants" : [ ]
     }, {
       "passable" : true,
       "sightBlocking" : false,
